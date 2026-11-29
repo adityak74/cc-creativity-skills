@@ -1,0 +1,12 @@
+{
+  "name": "creative-source",
+  "version": "1.1.0",
+  "description": "Creative method for original thinking, brainstorming, naming, creative writing, and artistic problem-solving",
+  "author": {
+    "name": "Aditya Karnam",
+    "url": "https://github.com/adityak74"
+  },
+  "repository": "https://github.com/adityak74/cc-creativity-skills",
+  "license": "MIT",
+  "keywords": ["creativity", "brainstorming", "ideation", "creative-writing", "divergent-thinking"]
+}

@@ -1,15 +1,17 @@
 # creative-source
 
-Activates deep creative intelligence for original thinking, breakthrough ideas,
-and artistic problem-solving.
+A creative method for original thinking, idea generation and artistic
+problem-solving.
 
-Use when generating novel ideas, brainstorming, creative writing, artistic
-direction, overcoming creative blocks, designing anything original, naming
-things, crafting narratives, finding unexpected connections, or any work where
-convention must yield to invention.
+Use it for brainstorming, naming, taglines and marketing copy, creative writing
+and storytelling, product or design concepts, artistic direction, reframing a
+stuck problem, or finding unexpected connections. It stays out of the way for
+tasks where correctness matters more than novelty, such as factual answers,
+debugging or technical architecture.
 
 ---
 
-Invoke with `/creative-source` or by describing a creative need. Claude shifts
-from competent assistant to creative collaborator operating from deep artistic
-intelligence.
+The skill activates automatically when a task calls for creative work, or you
+can invoke it with `/creative-source:creative-source`. It treats your
+constraints as fixed, pushes past the first conventional idea, and presents a
+few genuinely different directions with the thinking behind each.

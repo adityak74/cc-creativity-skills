@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="800" viewBox="0 0 800 800">
+  <title>Low Tide</title>
+  <defs>
+    <!-- warm wet sand, darkening toward the viewer -->
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.38" stop-color="#b8a594"/>
+      <stop offset="0.6" stop-color="#8d7d71"/>
+      <stop offset="0.82" stop-color="#5e5450"/>
+      <stop offset="1" stop-color="#36323a"/>
+    </linearGradient>
+    <!-- the thin sheet of water holds a cool dawn sky -->
+    <linearGradient id="film" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f4e63"/>
+      <stop offset="0.45" stop-color="#8f93a3"/>
+      <stop offset="0.8" stop-color="#dcc3b8"/>
+      <stop offset="1" stop-color="#f6e4d4"/>
+    </linearGradient>
+    <linearGradient id="swash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e4d4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c9c2c2" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="pool" cx="0.5" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#d8c4bd"/>
+      <stop offset="0.55" stop-color="#7f8596"/>
+      <stop offset="1" stop-color="#3a4252"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.42" r="0.78">
+      <stop offset="0.58" stop-color="#120f14" stop-opacity="0"/>
+      <stop offset="1" stop-color="#120f14" stop-opacity="0.55"/>
+    </radialGradient>
+    <linearGradient id="foot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a171c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1a171c" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4"/>
+      <feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0.2 0"/>
+    </filter>
+    <!-- bends the ripples so they read as sand, not a pattern -->
+    <filter id="warp" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.006 0.02" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.9"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+
+    <!-- three ripple variants: crest highlight + lee shadow -->
+    <g id="a">
+      <path d="M-80 0 Q -30 -9 20 0 T 120 0 T 220 1 T 320 -1 T 420 0 T 520 2 T 620 0 T 720 -1 T 820 0 T 920 0"
+            fill="none" stroke="#f6e6d2" stroke-opacity="0.3" stroke-width="1.4"/>
+      <path d="M-80 4 Q -30 -5 20 4 T 120 4 T 220 5 T 320 3 T 420 4 T 520 6 T 620 4 T 720 3 T 820 4 T 920 4"
+            fill="none" stroke="#2a221f" stroke-opacity="0.34" stroke-width="2.2"/>
+    </g>
+    <g id="b">
+      <path d="M-80 0 Q -10 -11 60 0 T 200 1 T 340 -1 T 480 0 T 620 1 T 760 0 T 900 0"
+            fill="none" stroke="#f6e6d2" stroke-opacity="0.26" stroke-width="1.4"/>
+      <path d="M-80 4 Q -10 -7 60 4 T 200 5 T 340 3 T 480 4 T 620 5 T 760 4 T 900 4"
+            fill="none" stroke="#2a221f" stroke-opacity="0.3" stroke-width="2.2"/>
+    </g>
+    <g id="c">
+      <path d="M-80 0 Q -45 -7 -10 0 T 60 0 T 130 1 T 200 0 T 270 -1 T 340 0 T 410 1 T 480 0 T 550 0 T 620 -1 T 690 0 T 760 1 T 830 0 T 900 0"
+            fill="none" stroke="#f6e6d2" stroke-opacity="0.24" stroke-width="1.2"/>
+      <path d="M-80 3 Q -45 -4 -10 3 T 60 3 T 130 4 T 200 3 T 270 2 T 340 3 T 410 4 T 480 3 T 550 3 T 620 2 T 690 3 T 760 4 T 830 3 T 900 3"
+            fill="none" stroke="#2a221f" stroke-opacity="0.28" stroke-width="2"/>
+    </g>
+
+    <path id="pool-shape" d="M470 604 C478 590 520 585 566 587 C612 589 646 597 641 609 C636 621 594 628 552 626 C516 625 492 622 476 616 C468 613 466 609 470 604 Z"/>
+    <clipPath id="poolclip"><use xlink:href="#pool-shape"/></clipPath>
+  </defs>
+
+  <!-- wet sand -->
+  <rect width="800" height="800" fill="url(#sand)"/>
+
+  <!-- ripple marks: spacing and scale widen toward the viewer -->
+  <g filter="url(#warp)">
+    <use xlink:href="#c" transform="translate(0 338) scale(1 0.55)"/>
+    <use xlink:href="#a" transform="translate(-22 347) scale(1 0.6)"/>
+    <use xlink:href="#b" transform="translate(-41 357) scale(1 0.64)"/>
+    <use xlink:href="#c" transform="translate(-58 368) scale(1 0.68)"/>
+    <use xlink:href="#a" transform="translate(-30 380) scale(1.02 0.72)"/>
+    <use xlink:href="#b" transform="translate(-8 393) scale(1.04 0.78)"/>
+    <use xlink:href="#a" transform="translate(-35 408) scale(1.06 0.84)"/>
+    <use xlink:href="#c" transform="translate(-62 424) scale(1.08 0.9)"/>
+    <use xlink:href="#b" transform="translate(-44 441) scale(1.1 0.96)"/>
+    <use xlink:href="#a" transform="translate(-15 459) scale(1.12 1.02)"/>
+    <use xlink:href="#c" transform="translate(-50 478) scale(1.15 1.1)"/>
+    <use xlink:href="#b" transform="translate(-78 499) scale(1.18 1.18)"/>
+    <use xlink:href="#a" transform="translate(-52 521) scale(1.21 1.26)"/>
+    <use xlink:href="#b" transform="translate(-20 545) scale(1.24 1.36)"/>
+    <use xlink:href="#c" transform="translate(-66 571) scale(1.28 1.46)"/>
+    <use xlink:href="#a" transform="translate(-95 642) scale(1.36 1.7)"/>
+    <use xlink:href="#b" transform="translate(-28 675) scale(1.4 1.84)"/>
+    <use xlink:href="#c" transform="translate(-80 710) scale(1.45 2)"/>
+    <use xlink:href="#a" transform="translate(-110 748) scale(1.5 2.16)"/>
+    <use xlink:href="#b" transform="translate(-70 788) scale(1.55 2.34)"/>
+  </g>
+
+  <!-- the stranded tide pool, sitting in a trough, holding a second moon -->
+  <use xlink:href="#pool-shape" fill="#2a2427" opacity="0.35" filter="url(#soft)" transform="translate(0 4)"/>
+  <use xlink:href="#pool-shape" fill="url(#pool)"/>
+  <g clip-path="url(#poolclip)">
+    <ellipse cx="560" cy="600" rx="22" ry="5" fill="#fff4e6" opacity="0.35" filter="url(#soft)"/>
+    <ellipse cx="560" cy="600" rx="9" ry="2.4" fill="#fff4e6"/>
+    <rect x="530" y="605" width="60" height="0.8" fill="#fff4e6" opacity="0.35"/>
+    <rect x="545" y="609" width="30" height="0.8" fill="#fff4e6" opacity="0.22"/>
+  </g>
+  <path d="M478 616 C500 624 530 627 556 626 C596 627 632 620 640 610" fill="none" stroke="#f6e6d2" stroke-opacity="0.4" stroke-width="1.1"/>
+
+  <!-- the retreating sheet of water -->
+  <path d="M-20 322 Q 60 312 140 318 T 300 326 T 460 316 T 620 322 T 820 318 L 820 -10 L -20 -10 Z" fill="url(#film)"/>
+  <!-- last swash, sliding back over the sand -->
+  <path d="M-20 322 Q 60 312 140 318 T 300 326 T 460 316 T 620 322 T 820 318 L 820 326 Q 760 334 700 330 Q 640 344 580 336 Q 520 330 470 338 Q 400 350 340 338 Q 280 332 220 340 Q 150 348 90 336 Q 40 330 -20 334 Z"
+        fill="url(#swash)"/>
+  <path d="M820 326 Q 760 334 700 330 Q 640 344 580 336 Q 520 330 470 338 Q 400 350 340 338 Q 280 332 220 340 Q 150 348 90 336 Q 40 330 -20 334"
+        fill="none" stroke="#fff6ec" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="14 3 6 2 22 4"/>
+  <path d="M-20 322 Q 60 312 140 318 T 300 326 T 460 316 T 620 322 T 820 318"
+        fill="none" stroke="#fff6ec" stroke-width="12" stroke-opacity="0.2" filter="url(#glow)" transform="translate(0 4)"/>
+  <path d="M-20 322 Q 60 312 140 318 T 300 326 T 460 316 T 620 322 T 820 318"
+        fill="none" stroke="#fff6ec" stroke-width="1.6" stroke-opacity="0.9"/>
+
+  <!-- reflected moon, broken into a shimmer trail -->
+  <circle cx="560" cy="226" r="28" fill="#fff4e6" opacity="0.3" filter="url(#glow)"/>
+  <circle cx="560" cy="226" r="14" fill="#fff4e6" opacity="0.95"/>
+  <g fill="#fff4e6">
+    <rect x="540" y="252" width="40" height="1.6" rx="0.8" opacity="0.5"/>
+    <rect x="548" y="262" width="26" height="1.4" rx="0.7" opacity="0.38"/>
+    <rect x="543" y="272" width="18" height="1.2" rx="0.6" opacity="0.3"/>
+    <rect x="556" y="282" width="14" height="1.1" rx="0.5" opacity="0.24"/>
+    <rect x="549" y="292" width="10" height="1" rx="0.5" opacity="0.18"/>
+    <rect x="557" y="302" width="6" height="1" rx="0.5" opacity="0.14"/>
+  </g>
+
+  <!-- atmosphere -->
+  <rect width="800" height="800" fill="url(#vig)"/>
+  <rect y="600" width="800" height="200" fill="url(#foot)"/>
+  <rect width="800" height="800" filter="url(#grain)"/>
+
+  <!-- tide-gauge: high water above, the waterline now -->
+  <g stroke="#fbf1e6" stroke-opacity="0.5" fill="none" stroke-width="1">
+    <line x1="736" y1="72" x2="736" y2="318"/>
+    <line x1="730" y1="72" x2="742" y2="72"/>
+    <line x1="732" y1="134" x2="740" y2="134"/>
+    <line x1="732" y1="196" x2="740" y2="196"/>
+    <line x1="732" y1="257" x2="740" y2="257"/>
+    <line x1="724" y1="318" x2="748" y2="318" stroke-opacity="0.9"/>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="9" letter-spacing="2" fill="#fbf1e6" text-anchor="end">
+    <text x="724" y="75" fill-opacity="0.55">HW</text>
+    <text x="718" y="321" fill-opacity="0.8">NOW</text>
+  </g>
+
+  <!-- type -->
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#fbf1e6">
+    <text x="64" y="724" font-size="30" font-weight="300" letter-spacing="14">LOW TIDE</text>
+    <rect x="66" y="738" width="28" height="1" fill-opacity="0.5"/>
+    <text x="66" y="760" font-size="11" letter-spacing="4" fill-opacity="0.65">05:41 · −0.2 M · EBB</text>
+  </g>
+</svg>

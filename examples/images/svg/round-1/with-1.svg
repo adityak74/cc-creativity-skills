@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="1200" viewBox="0 0 800 1200">
+  <title>Lot 4 Night Market</title>
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.09 0"/>
+    </filter>
+    <!-- worn road paint: punches streaky holes in whatever it's applied to -->
+    <filter id="paint" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05 0.45" numOctaves="2" seed="9" result="n"/>
+      <feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.6" result="m"/>
+      <feComposite in="SourceGraphic" in2="m" operator="in"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffc66b" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#ff9a3c" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.55" r="0.75">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.6"/>
+    </radialGradient>
+    <pattern id="peaches" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#41586b"/>
+      <circle cx="6" cy="6" r="5" fill="#f2a541"/>
+      <circle cx="4.5" cy="4.5" r="1.6" fill="#ffd9a0"/>
+    </pattern>
+
+    <!-- canopy tent seen from above: fill = two panels, color = the other two -->
+    <g id="tent">
+      <rect x="-42" y="-40" width="96" height="96" fill="#000" opacity="0.35"/>
+      <polygon points="-48,-48 48,-48 0,0" fill="currentColor"/>
+      <polygon points="48,-48 48,48 0,0"/>
+      <polygon points="48,48 -48,48 0,0" fill="currentColor"/>
+      <polygon points="-48,48 -48,-48 0,0"/>
+      <path d="M-48,-48 L48,48 M48,-48 L-48,48" stroke="#000" stroke-opacity="0.18" fill="none"/>
+      <rect x="-48" y="-48" width="96" height="96" fill="none" stroke="#f6ecd6" stroke-width="3" stroke-dasharray="8 4"/>
+    </g>
+    <!-- a person from above: shoulders + head -->
+    <g id="p">
+      <ellipse rx="11" ry="6" opacity="0.92"/>
+      <circle r="4.5" fill="#2a1f1a"/>
+    </g>
+    <path id="moth" d="M-3,-2 L0,0 L3,-2" stroke="#fff3cf" stroke-width="1" fill="none" opacity="0.85"/>
+    <g id="ff"><circle r="5" fill="#d9f27a" opacity="0.18"/><circle r="1.4" fill="#eaff9e"/></g>
+
+    <path id="wireA" d="M15,670 Q80,752 145,800 Q210,752 275,670 Q340,752 405,800 Q470,752 535,670 Q600,752 665,800 Q730,752 795,670"/>
+    <path id="wireB" d="M15,800 Q80,718 145,670 Q210,718 275,800 Q340,718 405,670 Q470,718 535,800 Q600,718 665,670 Q730,718 795,800"/>
+  </defs>
+
+  <!-- asphalt -->
+  <rect width="800" height="1200" fill="#171a24"/>
+  <g fill="#1e2232" opacity="0.75">
+    <ellipse cx="130" cy="180" rx="140" ry="50" transform="rotate(-12 130 180)"/>
+    <ellipse cx="640" cy="340" rx="110" ry="60" transform="rotate(20 640 340)"/>
+    <ellipse cx="300" cy="980" rx="160" ry="40" transform="rotate(-6 300 980)"/>
+    <ellipse cx="700" cy="1120" rx="90" ry="55"/>
+    <ellipse cx="90" cy="720" rx="70" ry="120"/>
+    <ellipse cx="520" cy="60" rx="120" ry="35" transform="rotate(8 520 60)"/>
+  </g>
+  <g stroke="#0d0f16" stroke-width="1.6" fill="none">
+    <path d="M60,300 L72,322 L58,348 L80,371 L76,402"/>
+    <path d="M720,120 L705,146 L716,170 L698,199"/>
+    <path d="M610,960 L630,981 L622,1010 L645,1036 L640,1060"/>
+    <path d="M180,1080 L200,1095 L196,1122 L214,1150"/>
+  </g>
+  <rect width="800" height="1200" filter="url(#grain)"/>
+
+  <!-- painted headline, stretched like street lettering -->
+  <text x="400" y="78" fill="#efe4c8" font-family="Helvetica, Arial, sans-serif" font-weight="700" text-anchor="middle" font-size="19" letter-spacing="6">LOT 4 · BEHIND HOLLIS HARDWARE</text>
+  <g filter="url(#paint)" fill="#efe4c8" font-family="Impact, 'Arial Narrow', 'Helvetica Neue', Helvetica, sans-serif" font-weight="900" text-anchor="middle">
+    <text transform="translate(400 262) scale(1 2.1)" font-size="104" letter-spacing="10">NIGHT</text>
+    <text transform="translate(400 448) scale(1 2.1)" font-size="104" letter-spacing="6">MARKET</text>
+  </g>
+
+  <!-- lamp glow pooled on the asphalt -->
+  <g fill="url(#glow)">
+    <circle cx="80" cy="600" r="125"/><circle cx="210" cy="600" r="125"/><circle cx="340" cy="600" r="125"/>
+    <circle cx="470" cy="600" r="125"/><circle cx="600" cy="600" r="125"/><circle cx="730" cy="600" r="125"/>
+    <circle cx="80" cy="870" r="125"/><circle cx="210" cy="870" r="125"/><circle cx="340" cy="870" r="125"/>
+    <circle cx="470" cy="870" r="125"/><circle cx="600" cy="870" r="125"/><circle cx="730" cy="870" r="125"/>
+  </g>
+
+  <!-- parking stall lines -->
+  <g filter="url(#paint)" fill="#efe4c8" opacity="0.85">
+    <rect x="12" y="530" width="6" height="140"/><rect x="142" y="530" width="6" height="140"/><rect x="272" y="530" width="6" height="140"/>
+    <rect x="402" y="530" width="6" height="140"/><rect x="532" y="530" width="6" height="140"/><rect x="662" y="530" width="6" height="140"/>
+    <rect x="792" y="530" width="6" height="140"/>
+    <rect x="12" y="800" width="6" height="140"/><rect x="142" y="800" width="6" height="140"/><rect x="272" y="800" width="6" height="140"/>
+    <rect x="402" y="800" width="6" height="140"/><rect x="532" y="800" width="6" height="140"/><rect x="662" y="800" width="6" height="140"/>
+    <rect x="792" y="800" width="6" height="140"/>
+  </g>
+
+  <!-- row one -->
+  <use xlink:href="#tent" transform="translate(80 600) rotate(-3)" fill="#f3d9b1" color="#e2533a"/>
+  <use xlink:href="#tent" transform="translate(210 600) rotate(2)" fill="#e9c46a" color="#2f8f83"/>
+  <g transform="translate(340 600)">
+    <circle cx="5" cy="7" r="50" fill="#000" opacity="0.35"/>
+    <circle r="50" fill="#f6ecd6"/>
+    <g fill="#e2533a">
+      <path d="M0,0 L35.4,35.4 A50,50 0 0 1 0,50 Z"/>
+      <path d="M0,0 L-35.4,35.4 A50,50 0 0 1 -50,0 Z"/>
+      <path d="M0,0 L-35.4,-35.4 A50,50 0 0 1 0,-50 Z"/>
+      <path d="M0,0 L35.4,-35.4 A50,50 0 0 1 50,0 Z"/>
+    </g>
+    <circle r="4" fill="#3a2a20"/>
+  </g>
+  <use xlink:href="#tent" transform="translate(470 600) rotate(4)" fill="#c8412f" color="#f2a541"/>
+  <use xlink:href="#tent" transform="translate(600 600) rotate(-2)" fill="#f1e3c6" color="#3d5a80"/>
+  <use xlink:href="#tent" transform="translate(730 600) rotate(3)" fill="#e9c46a" color="#c8412f"/>
+
+  <!-- row two -->
+  <use xlink:href="#tent" transform="translate(80 870) rotate(2)" fill="#f3d9b1" color="#7a9e7e"/>
+  <use xlink:href="#tent" transform="translate(210 870) rotate(-4)" fill="#f3e4cf" color="#d17a9b"/>
+  <use xlink:href="#tent" transform="translate(340 870) rotate(1)" fill="#2f8f83" color="#e9c46a"/>
+  <use xlink:href="#tent" transform="translate(470 870) rotate(-2)" fill="#3d5a80" color="#f3d9b1"/>
+  <!-- the peach truck, backed in -->
+  <g transform="translate(600 870) rotate(-2)">
+    <rect x="-26" y="-55" width="62" height="134" rx="12" fill="#000" opacity="0.35"/>
+    <rect x="-30" y="-62" width="60" height="124" rx="12" fill="#6f8fa8"/>
+    <rect x="-25" y="-48" width="50" height="26" rx="5" fill="#26313d"/>
+    <rect x="-26" y="-14" width="52" height="66" rx="3" fill="url(#peaches)"/>
+    <rect x="-30" y="62" width="60" height="14" rx="2" fill="#5b7a91"/>
+    <circle cx="-14" cy="70" r="4.5" fill="#f2a541"/><circle cx="2" cy="69" r="4.5" fill="#f2a541"/>
+  </g>
+  <use xlink:href="#tent" transform="translate(730 870) rotate(3)" fill="#2f8f83" color="#e2533a"/>
+
+  <!-- the crowd in the aisle -->
+  <use xlink:href="#p" transform="translate(40 712) rotate(20)" fill="#c8412f"/>
+  <use xlink:href="#p" transform="translate(95 760) rotate(80)" fill="#f1e3c6"/>
+  <use xlink:href="#p" transform="translate(128 718) rotate(150)" fill="#3d5a80"/>
+  <use xlink:href="#p" transform="translate(176 748) rotate(40)" fill="#e9c46a"/>
+  <use xlink:href="#p" transform="translate(196 704) rotate(110)" fill="#2f8f83"/>
+  <use xlink:href="#p" transform="translate(248 772) rotate(10)" fill="#d17a9b"/>
+  <use xlink:href="#p" transform="translate(262 730) rotate(95)" fill="#5a4a42"/>
+  <use xlink:href="#p" transform="translate(318 708) rotate(60)" fill="#f1e3c6"/>
+  <use xlink:href="#p" transform="translate(332 764) rotate(170)" fill="#c8412f"/>
+  <use xlink:href="#p" transform="translate(352 742) rotate(30)" fill="#e9c46a"/>
+  <use xlink:href="#p" transform="translate(420 720) rotate(130)" fill="#3d5a80"/>
+  <use xlink:href="#p" transform="translate(448 776) rotate(70)" fill="#2f8f83"/>
+  <use xlink:href="#p" transform="translate(500 702) rotate(5)" fill="#d17a9b"/>
+  <use xlink:href="#p" transform="translate(512 748) rotate(100)" fill="#f1e3c6"/>
+  <use xlink:href="#p" transform="translate(578 724) rotate(45)" fill="#c8412f"/>
+  <use xlink:href="#p" transform="translate(596 780) rotate(160)" fill="#5a4a42"/>
+  <use xlink:href="#p" transform="translate(612 774) rotate(20)" fill="#e9c46a"/>
+  <use xlink:href="#p" transform="translate(660 712) rotate(85)" fill="#2f8f83"/>
+  <use xlink:href="#p" transform="translate(700 756) rotate(140)" fill="#f1e3c6"/>
+  <use xlink:href="#p" transform="translate(752 720) rotate(55)" fill="#3d5a80"/>
+  <use xlink:href="#p" transform="translate(770 774) rotate(115)" fill="#d17a9b"/>
+
+  <!-- string lights, poles at every stall line -->
+  <g fill="none">
+    <use xlink:href="#wireA" stroke="#07080c" stroke-width="1.5"/>
+    <use xlink:href="#wireB" stroke="#07080c" stroke-width="1.5"/>
+    <g filter="url(#soft)" opacity="0.8">
+      <use xlink:href="#wireA" stroke="#ffc66b" stroke-width="14" stroke-linecap="round" stroke-dasharray="0 22"/>
+      <use xlink:href="#wireB" stroke="#ffc66b" stroke-width="14" stroke-linecap="round" stroke-dasharray="0 22" stroke-dashoffset="11"/>
+    </g>
+    <use xlink:href="#wireA" stroke="#fffbe9" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 22"/>
+    <use xlink:href="#wireB" stroke="#fffbe9" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 22" stroke-dashoffset="11"/>
+  </g>
+  <g fill="#0b0c10" stroke="#efe4c8" stroke-width="1.5">
+    <circle cx="15" cy="670" r="5"/><circle cx="145" cy="670" r="5"/><circle cx="275" cy="670" r="5"/><circle cx="405" cy="670" r="5"/>
+    <circle cx="535" cy="670" r="5"/><circle cx="665" cy="670" r="5"/><circle cx="795" cy="670" r="5"/>
+    <circle cx="15" cy="800" r="5"/><circle cx="145" cy="800" r="5"/><circle cx="275" cy="800" r="5"/><circle cx="405" cy="800" r="5"/>
+    <circle cx="535" cy="800" r="5"/><circle cx="665" cy="800" r="5"/><circle cx="795" cy="800" r="5"/>
+  </g>
+
+  <!-- moths that found the bulbs -->
+  <use xlink:href="#moth" transform="translate(98 735) rotate(-20)"/>
+  <use xlink:href="#moth" transform="translate(76 752) rotate(30)"/>
+  <use xlink:href="#moth" transform="translate(224 720) rotate(10)"/>
+  <use xlink:href="#moth" transform="translate(360 744) rotate(-35)"/>
+  <use xlink:href="#moth" transform="translate(342 760) rotate(15)"/>
+  <use xlink:href="#moth" transform="translate(486 728)"/>
+  <use xlink:href="#moth" transform="translate(624 742) rotate(40)"/>
+  <use xlink:href="#moth" transform="translate(610 724) rotate(-10)"/>
+  <use xlink:href="#moth" transform="translate(744 734) rotate(25)"/>
+
+  <!-- fireflies at the edges of the lot -->
+  <use xlink:href="#ff" x="62" y="128"/><use xlink:href="#ff" x="210" y="112"/><use xlink:href="#ff" x="352" y="150"/>
+  <use xlink:href="#ff" x="590" y="118"/><use xlink:href="#ff" x="738" y="160"/><use xlink:href="#ff" x="480" y="140"/>
+  <use xlink:href="#ff" x="40" y="496"/><use xlink:href="#ff" x="268" y="505"/><use xlink:href="#ff" x="548" y="490"/>
+  <use xlink:href="#ff" x="760" y="510"/><use xlink:href="#ff" x="120" y="962"/><use xlink:href="#ff" x="402" y="975"/>
+  <use xlink:href="#ff" x="676" y="958"/><use xlink:href="#ff" x="560" y="984"/>
+
+  <rect width="800" height="1200" fill="url(#vig)"/>
+
+  <!-- the details -->
+  <g fill="#efe4c8" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="60" y="1004" width="680" height="4" opacity="0.8"/>
+    <text x="400" y="1056" font-size="34" font-weight="800" letter-spacing="3">FRIDAYS · JUNE 6 – AUG 29</text>
+    <text x="400" y="1094" font-size="20" font-weight="700" letter-spacing="4" fill="#ffc66b">6 PM TILL THE LAST BULB GOES OUT</text>
+    <text x="400" y="1136" font-size="17" font-style="italic" font-family="Georgia, 'Times New Roman', serif" opacity="0.85">peaches off a tailgate · tamales · honey · a man who sharpens knives · two fiddles</text>
+    <text x="400" y="1170" font-size="13" letter-spacing="5" opacity="0.6">PARK ON MAIN · THE LOT IS SPOKEN FOR</text>
+  </g>
+</svg>

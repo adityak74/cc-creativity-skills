@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Ember &amp; Oak Coffee Roasters</title>
+  <defs>
+    <radialGradient id="glow" cx="398" cy="336" r="125" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC56B" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#F07A24" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#8C3E18" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="log"><ellipse cx="400" cy="330" rx="175" ry="225"/></clipPath>
+  </defs>
+
+  <rect width="800" height="800" fill="#F2EADB"/>
+
+  <!-- End of an oak log, shaped like a coffee bean; the heartwood is still burning -->
+  <g clip-path="url(#log)">
+    <ellipse cx="400" cy="330" rx="175" ry="225" fill="#3B2316"/>
+    <g fill="none" stroke-linejoin="round">
+      <ellipse cx="401" cy="331" rx="160" ry="208" transform="rotate(-2 400 330)" stroke="#4A2C1A" stroke-width="3.4"/>
+      <ellipse cx="399" cy="332" rx="146" ry="190" transform="rotate(1.5 400 330)" stroke="#55321C" stroke-width="3.2"/>
+      <ellipse cx="402" cy="333" rx="131" ry="172" transform="rotate(-3 400 330)" stroke="#62371D" stroke-width="3.2"/>
+      <ellipse cx="398" cy="333" rx="117" ry="154" transform="rotate(2 400 330)" stroke="#713C1E" stroke-width="3"/>
+      <ellipse cx="401" cy="334" rx="103" ry="136" transform="rotate(-1.5 400 330)" stroke="#82411F" stroke-width="3"/>
+      <ellipse cx="398" cy="335" rx="89" ry="118" transform="rotate(3 400 330)" stroke="#9A4A20" stroke-width="2.8"/>
+      <ellipse cx="400" cy="335" rx="75" ry="100" transform="rotate(-2.5 400 330)" stroke="#B85521" stroke-width="2.8"/>
+      <ellipse cx="399" cy="336" rx="61" ry="81" transform="rotate(2 400 330)" stroke="#D86423" stroke-width="2.6"/>
+      <ellipse cx="398" cy="336" rx="47" ry="63" transform="rotate(-1 400 330)" stroke="#EE7A28" stroke-width="2.6"/>
+      <ellipse cx="398" cy="337" rx="33" ry="45" transform="rotate(3 400 330)" stroke="#F99A3A" stroke-width="2.4"/>
+      <ellipse cx="398" cy="337" rx="19" ry="27" stroke="#FFBE5C" stroke-width="2.4"/>
+    </g>
+    <ellipse cx="398" cy="336" rx="125" ry="160" fill="url(#glow)"/>
+    <circle cx="398" cy="337" r="7" fill="#FFE6B0"/>
+  </g>
+
+  <!-- Drying check in the wood doubles as the bean's center crease -->
+  <path d="M420,90 C330,220 480,300 408,370 C340,440 460,480 380,570"
+        fill="none" stroke="#F2EADB" stroke-width="15" stroke-linecap="round"/>
+  <ellipse cx="400" cy="330" rx="175" ry="225" fill="none" stroke="#2A170D" stroke-width="5"/>
+
+  <g fill="#2A170D" text-anchor="middle">
+    <text x="400" y="652" font-family="Georgia, 'Times New Roman', serif" font-size="66" letter-spacing="10">EMBER <tspan fill="#D9601F" font-style="italic" letter-spacing="0">&amp;</tspan> OAK</text>
+    <line x1="250" y1="690" x2="320" y2="690" stroke="#2A170D" stroke-width="1.5"/>
+    <line x1="480" y1="690" x2="550" y2="690" stroke="#2A170D" stroke-width="1.5"/>
+    <text x="400" y="697" font-family="'Helvetica Neue', Arial, sans-serif" font-size="19" letter-spacing="6">ROASTERS</text>
+    <text x="400" y="740" font-family="'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="5" fill="#8C5A3A">SLOW FIRE · HARD WOOD</text>
+  </g>
+</svg>

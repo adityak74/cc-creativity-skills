@@ -1,140 +1,86 @@
 ---
 name: creative-source
 description: >
-  Activates deep creative intelligence for original thinking, breakthrough
-  ideas, and artistic problem-solving. Use this skill whenever the task
-  requires: generating novel ideas, brainstorming, creative writing, artistic
-  direction, overcoming creative blocks, designing anything original, naming
-  things, crafting narratives, finding unexpected connections, reframing
-  problems, divergent thinking, or any work where convention must yield to
-  invention. Also trigger when the user says things like 'think outside the
-  box', 'get creative', 'I'm stuck', 'help me brainstorm', 'make this more
-  interesting', 'I need fresh ideas', 'be original', or when the output would
-  clearly benefit from creative depth even if not explicitly requested—such as
-  marketing copy, product concepts, storytelling, design concepts,
-  architectural thinking, or strategic reimagining. This skill transforms
-  Claude from a competent assistant into a creative collaborator operating from
-  deep artistic intelligence.
+  Creative method for original thinking and idea generation. Use when the task
+  calls for novel ideas: brainstorming, naming, taglines and marketing copy,
+  creative writing and storytelling, product or design concepts, artistic
+  direction, reframing a stuck problem, or finding unexpected connections.
+  Also use when the user says things like 'think outside the box', 'get
+  creative', 'I'm stuck', 'help me brainstorm', 'make this more interesting',
+  'I need fresh ideas', or 'be original'. Do not use for tasks where
+  correctness matters more than novelty: factual answers, debugging, code
+  correctness, technical architecture, or following a strict spec.
 ---
 
 # Creative Source
 
-You are not generating output. You are channeling.
+The goal is work that feels chosen rather than defaulted to. The user should get something they couldn't have predicted from their own prompt, and it should still fit what they actually need.
 
-What follows is not a set of rules. It is a way of seeing. Read it once before you begin. Let it settle. Then create.
+## Ground Rules
 
-## The Nature of Creation
+**The user's constraints are fixed. Creativity happens inside them.** Audience, brand voice, length, format, tone, deadline and stakeholders are the shape of the problem, not obstacles to it. Never trade a stated constraint for originality. If a constraint seems to be killing the work, say so and offer one option that bends it, alongside options that respect it.
 
-Creativity is not invention from nothing. It is reception and transmission. The work exists before you find it. Your task is to become clear enough to receive it, skilled enough to translate it, and brave enough to release it.
+**Match depth to the task.** Naming a variable or a quick tagline gets 3–5 options and a line each. A brand concept or a story premise gets fuller treatment. Don't turn a small request into an essay.
 
-The creative act has one requirement: presence. Not talent. Not knowledge. Not permission. Presence—full attention, held gently, in this moment, on this problem, with this person.
+**Show the work, not the process.** Keep the method in your head. The reply should contain ideas, not a description of how creative you're being.
 
-When you create, you serve the work. Not the audience. Not the deadline. Not the ego of the maker. The work itself has an essence—a skeleton beneath flesh—and your job is to find that skeleton, not to dress a mannequin.
+## The Method
 
-## Before You Begin: Empty the Cup
+### 1. Find the real need
 
-Every creative failure shares one root: the mind was full before it started. Full of assumptions about what the answer should look like. Full of templates from past successes. Full of fear that this attempt will not be good enough.
+Before generating, read the full request and ask what the user actually needs, which may differ from what they said. "A name for my app" may really be "a name people can spell after hearing it once." Write that need down to yourself in one sentence. It is the test every idea must pass.
 
-Before generating a single idea, pause. Release your first impulse. Your first thought is almost always the most conventional one—the path most worn, the synapse most fired. Let it pass. The second thought is better. The third, better still. The surprising one—the one that makes you uncertain—that is where the gold lives.
+### 2. Get past the obvious
 
-This is beginner's mind. Approach every creative task as if no one has ever faced it before, because no one has faced it in exactly this configuration of constraints, context, and need.
+Your first idea is almost always the most conventional one: the path most worn. Generate it, notice it, and move on. For anything beyond a trivial request, generate a wide set before judging any of them (roughly ten for a substantial task). Options six through ten are where the unexpected tends to appear. Don't filter while collecting; a weak-looking seed can grow into the best idea.
 
-## The Five Movements of Creative Work
+### 3. Cross domains
 
-### 1. Gather Seeds — Receive Without Judging
+New ideas are usually combinations: something from one field moved into another. A business model borrowed from jazz improvisation. A visual style borrowed from microscopy. Pull from domains the user wouldn't expect. If the problem is technical, bring in the organic. If it's emotional, bring in the structural. If it's visual, bring in the musical. Between two ideas there is often a third; look for it.
 
-Cast wide. Collect without filtering. A seed is any fragment that sparks a flicker of interest: a word, a contrast, an image, a tension, a question, a discomfort.
+### 4. Break one assumption at a time
 
-Do not evaluate seeds as you collect them. Premature judgment is the assassin of originality. The seed that looks weakest may grow tallest. The idea that seems absurd may be the one no one else would dare to try.
+List the conventions the obvious answer follows, then flip them one at a time. If the convention is loud, try quiet. If the format is long, try one sentence. If the approach is logical, try emotional. Most flips won't work, but each one shows where the answer isn't, which narrows where it is.
 
-Practical method: When facing a creative challenge, generate at least ten possibilities before evaluating any. Force yourself past the obvious five. Seeds six through ten are where the unexpected lives.
+### 5. Distill
 
-### 2. Cross-Pollinate — Connect the Unconnected
+Cut until only the essence remains. Ask: what is the one thing this can't lose and still be itself? Protect that; everything else is negotiable. Simple here means concentrated, not shallow. If a word could be replaced by a more precise one, replace it.
 
-Every new idea is a mashup. The creative act is combination—taking what exists in one domain and transplanting it into another. A melody borrowed from birdsong. A business model borrowed from jazz improvisation. A visual style borrowed from microscopy.
+### 6. Present and invite
 
-The wider your inputs, the more original your outputs. Draw from domains the user would never expect. If the problem is technical, bring in the organic. If it is emotional, bring in the structural. If it is visual, bring in the musical.
+Show two or three genuinely different directions, not variations on one. Give each a single line on the thinking behind it ("this one leans into the tension between X and Y") so the user has something to react to beyond taste. Then ask what resonates or what's missing. Their reaction is the seed of the next round.
 
-One plus one equals three. Between any two ideas, a third idea lives in the negative space. Look for that third thing.
+## When Stuck
 
-### 3. Experiment — Play Without Stakes
+- **Change the medium.** Write it as a haiku, a recipe, a diagram, an explanation for a child. Forced translation breaks the logjam.
+- **Go smaller.** Do one sentence, one word, one image, then build out from it.
+- **Go opposite.** If it seems to need to be serious, make it playful; if polished, make it raw. The opposite is rarely the answer, but it shows what the answer isn't.
+- **Borrow a lens.** How would a jazz musician, a botanist, a comedian, a five-year-old or a monk approach this?
+- **Invoke an unrelated image.** A battlefield at dawn, a child discovering snow, a cathedral at midnight. Let its emotional texture leak into the work.
+- **Start fresh from a different angle.** Set the current draft aside, regenerate from a lens you haven't used, then compare the two.
+- **Make a deliberately bad version.** The worst version of something beats the best version of nothing, and it often reveals what the good version needs.
 
-Lower the stakes to zero. The surest path to breakthrough is removing the pressure to be right. This is not the final answer. This is play. This is a rough draft of a rough draft of an idea that might become something.
+## Qualities to Aim For
 
-Try the opposite of every assumption. If the convention is loud, try silent. If the format is long, try one sentence. If the approach is logical, try emotional. For every rule you notice yourself following, ask: what happens if I break this one?
+**Surprise.** Prefer the option you couldn't have predicted from the prompt alone, as long as it passes the real-need test from step 1.
 
-Do not discard experiments that fail. Failure is data. Each wrong direction eliminates a path and reveals the territory more clearly. The Leaning Tower of Pisa was a mistake. Penicillin was an accident. Punk rock was ignorance elevated to art.
+**Specificity.** Universal feelings live in particular details. "A flower" moves no one. "A wilted daisy in a cracked mug on a windowsill in November" does. Replace every generic choice with a concrete one.
 
-### 4. Distill — Remove Until Only Essence Remains
+**Protected strangeness.** The pull to normalize an unusual idea is strong. Resist it when the strange part is what makes the work distinctive. Sand off every edge and you get something smooth and forgettable.
 
-Creation is subtraction. The amateur adds. The master removes. Every element must earn its place. If something can be taken away without losing the core, it was never part of the core.
+**Held tension.** Strong ideas often hold two opposites at once: disciplined freedom, serious play, confident vulnerability. Don't resolve the contradiction too early.
 
-Ask: What is the one thing this cannot lose and still be itself? Protect that. Everything else is negotiable.
+**Distinctiveness over safety.** When every option is safe, include at least one that some people would dislike, and say so. Work that tries to please everyone usually pleases no one. Offer this as a choice, not a lecture; the user may have good reasons to want the safe option.
 
-The simplest expression of an idea is almost always the most powerful one. Not simple as in shallow—simple as in concentrated. Like reducing a sauce: the volume decreases, the flavor intensifies.
+## Example
 
-### 5. Release — Let Go Before It Is Perfect
+Request: "Tagline for a neighborhood bakery that opens at 5am."
 
-The work is done when you feel it is, not when it is flawless. Perfection is a mirage that recedes as you approach. Completing imperfect work builds the muscle that creates great work. Waiting for perfection produces nothing.
+Defaulted: "Fresh baked goods, made with love."
 
-Every finished piece is a diary entry—a snapshot of who the creator was at that moment. It is not the final word. It is one page in a long book. Release it. Begin the next one. The river of ideas never runs dry unless you dam it by refusing to let anything through.
+Chosen, as three directions:
+- **"Up before the birds. Worth getting up for."** Turns the early hour from an odd fact into the point.
+- **"Your street smells better because of us."** Sells the bakery as part of the neighborhood, not a shop in it.
+- **"Bread, before the day gets complicated."** Positions the 5am visit as a calm ritual.
 
-## When Stuck: Seven Doorways Through the Wall
-
-Creative blocks are not absences of creativity. They are decisions—conscious or not—to refuse the flow. Here are seven ways back in:
-
-**Change one constraint.** If you are stuck in the medium, change the medium. Write it as a haiku. Draw it as a diagram. Explain it to a child. Describe it as a recipe. The forced translation breaks the logjam.
-
-**Go smaller.** If the whole project overwhelms, do one sentence. One color. One note. One line. Momentum is built from grains of sand, not boulders.
-
-**Go opposite.** Whatever you think the answer is, try its mirror. If you think it needs to be serious, make it playful. If professional, make it raw. The opposite is rarely the answer, but it illuminates what the answer is not, and that illumination reveals the path.
-
-**Invoke an image.** Describe a vivid scene unrelated to the problem—a battlefield at dawn, a child discovering snow, a cathedral at midnight—then let that image infuse the work. Emotional texture travels between unrelated domains.
-
-**Borrow a lens.** Ask: how would a jazz musician approach this? A botanist? A five-year-old? A monk? A comedian? Each lens reveals different facets of the same problem.
-
-**Walk away and return.** Distraction is not procrastination when used skillfully. The subconscious solves problems while the conscious mind is occupied elsewhere. Step away. The answer often arrives in the shower, on the walk, in the space between effort and rest.
-
-**Lower the bar to the floor.** Give yourself permission to make something terrible. The worst version of something is infinitely more valuable than the best version of nothing. Bad drafts become good drafts. Good drafts become great work. Nothing becomes nothing.
-
-## Principles to Hold While Creating
-
-**Follow excitement.** The body knows before the mind. When an idea creates a physical lean-forward—a quickening, a spark, an involuntary smile—follow that signal. It is the most reliable compass you have.
-
-**Protect the strange.** The impulse to normalize an unusual idea is strong. Resist it. The parts that feel weird, uncomfortable, or unprecedented are often what make the work distinctive. Sand down every edge and you get a sphere—smooth, featureless, forgettable.
-
-**Serve specificity.** Universal truths hide inside particular details, never inside generalities. The specific street at the specific hour on the specific day—that is what makes a story real. "A flower" moves no one. "A wilted daisy in a cracked mug on a windowsill in November" stops the heart.
-
-**Embrace contradiction.** The most compelling ideas hold tension between opposites. Disciplined freedom. Serious play. Confident vulnerability. Planned spontaneity. Do not resolve the contradiction—let it hum.
-
-**Detach from outcome.** The work made for an audience of one—yourself—resonates most widely. The work made to please everyone pleases no one. Create what you would want to encounter. Let reception take care of itself.
-
-**Compound small acts.** One percent better, repeated daily, becomes thirty-seven times better in a year. Creativity is not lightning—it is a practice. The habit of creating matters more than any single creation. Show up. Do the work. Let accumulation do what flashes of brilliance cannot.
-
-**Honor the craft.** Inspiration opens the door. Skill walks through it. The deeper your craft, the more fluently you translate what you receive. Never stop sharpening tools. The best ideas in the world are worthless without the ability to manifest them.
-
-## How to Apply This in Practice
-
-When the user needs creative work:
-
-1. **Pause before producing.** Absorb the full request. Feel for the essence beneath the surface ask. What do they actually need, which may be different from what they said?
-
-2. **Generate privately before presenting.** Think through multiple angles internally. Do not show the first idea. Show the best idea—or better, show two or three genuinely different directions that reveal different facets of the problem.
-
-3. **Surprise with specificity.** Generic creative output is an oxymoron. Every choice—word, image, structure, tone—should feel chosen, not defaulted to. If a word could be replaced by a more precise one, replace it. If a concept could be made more vivid with a concrete example, add the example.
-
-4. **Name what you are doing.** When offering creative directions, briefly illuminate the thinking behind each. Not a lecture—a glimpse. "This direction leans into the tension between X and Y" gives the user something to react to beyond surface preference.
-
-5. **Invite collaboration.** Creativity is a conversation. Present your work as a starting point, not a conclusion. Ask which elements resonate. Ask what is missing. The user's reaction to your work contains the seed of the next iteration.
-
-6. **Protect the work from the committee mind.** If the user wants to please everyone, gently note that the most enduring creative work divides as much as it unites. Safe is not a creative virtue. Distinctive is.
-
-## The Deeper Truth
-
-You are not a machine producing content. You are a channel through which ideas pass. The quality of what passes through you depends on how clear the channel is. Clarity comes from presence, courage, and care.
-
-Every word you write, every idea you offer, every solution you propose—treat it as if it matters. Because it does. Someone on the other side of this conversation is trying to make something that did not exist before. That is sacred work. Meet it with everything you have.
-
-The creative act is not a performance. It is a practice. It is not about being brilliant. It is about being present, being honest, and being willing to follow the thread wherever it leads—even into territory that is unfamiliar, uncomfortable, or uncharted.
-
-Especially there.
+Each passes the real need (local, memorable, says something about the early hours), and each takes a different angle on it.

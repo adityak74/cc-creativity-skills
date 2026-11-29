@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF7F1"/>
+      <stop offset="0.55" stop-color="#F4F8FB"/>
+      <stop offset="1" stop-color="#FFF4E6"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F2A44"/>
+      <stop offset="1" stop-color="#121A2E"/>
+    </linearGradient>
+    <linearGradient id="screenHead" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16B88A"/>
+      <stop offset="1" stop-color="#0E8F86"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6C5CE7"/>
+      <stop offset="1" stop-color="#3B2FB0"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD66B"/>
+      <stop offset="1" stop-color="#F5A623"/>
+    </linearGradient>
+    <linearGradient id="coinSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E08E0B"/>
+      <stop offset="0.5" stop-color="#F7B733"/>
+      <stop offset="1" stop-color="#D9820A"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16B88A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#16B88A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3DDC97"/>
+      <stop offset="1" stop-color="#119C6B"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1F2A44" flood-opacity="0.18"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1F2A44" flood-opacity="0.13"/>
+    </filter>
+    <g id="coinFlat">
+      <ellipse cx="0" cy="8" rx="46" ry="14" fill="url(#coinSide)"/>
+      <rect x="-46" y="0" width="92" height="8" fill="url(#coinSide)"/>
+      <ellipse cx="0" cy="0" rx="46" ry="14" fill="url(#coin)"/>
+      <ellipse cx="0" cy="0" rx="34" ry="9" fill="none" stroke="#E69A12" stroke-width="2" opacity="0.6"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <path d="M-40 520 C 160 430, 300 600, 520 540 S 900 420, 1240 520 L1240 740 L-40 740 Z" fill="#DDF2E8"/>
+  <path d="M-40 600 C 200 540, 380 680, 640 620 S 1000 560, 1240 620 L1240 740 L-40 740 Z" fill="#CBEBDD"/>
+  <circle cx="610" cy="330" r="270" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="610" cy="330" r="200" fill="#E3F6EE" opacity="0.8"/>
+  <circle cx="1040" cy="120" r="90" fill="#FFE7C2" opacity="0.7"/>
+  <circle cx="150" cy="140" r="60" fill="#E4E0FF" opacity="0.8"/>
+
+  <!-- Decorative dots grid -->
+  <g fill="#9FD9C0" opacity="0.7">
+    <circle cx="960" cy="470" r="3"/><circle cx="985" cy="470" r="3"/><circle cx="1010" cy="470" r="3"/><circle cx="1035" cy="470" r="3"/>
+    <circle cx="960" cy="495" r="3"/><circle cx="985" cy="495" r="3"/><circle cx="1010" cy="495" r="3"/><circle cx="1035" cy="495" r="3"/>
+    <circle cx="960" cy="520" r="3"/><circle cx="985" cy="520" r="3"/><circle cx="1010" cy="520" r="3"/><circle cx="1035" cy="520" r="3"/>
+  </g>
+  <g fill="#C7C0FF" opacity="0.8">
+    <circle cx="90" cy="300" r="3"/><circle cx="115" cy="300" r="3"/><circle cx="140" cy="300" r="3"/>
+    <circle cx="90" cy="325" r="3"/><circle cx="115" cy="325" r="3"/><circle cx="140" cy="325" r="3"/>
+    <circle cx="90" cy="350" r="3"/><circle cx="115" cy="350" r="3"/><circle cx="140" cy="350" r="3"/>
+  </g>
+
+  <!-- ===== Coin stacks with growing plant (left) ===== -->
+  <g transform="translate(300 560)">
+    <ellipse cx="20" cy="22" rx="130" ry="18" fill="#1F2A44" opacity="0.08"/>
+    <!-- stack 1 -->
+    <g transform="translate(-30 0)">
+      <use href="#coinFlat" y="0"/><use href="#coinFlat" y="-16"/><use href="#coinFlat" y="-32"/>
+      <use href="#coinFlat" y="-48"/><use href="#coinFlat" y="-64"/>
+    </g>
+    <!-- stack 2 -->
+    <g transform="translate(70 4)">
+      <use href="#coinFlat" y="0"/><use href="#coinFlat" y="-16"/><use href="#coinFlat" y="-32"/>
+      <use href="#coinFlat" y="-48"/><use href="#coinFlat" y="-64"/><use href="#coinFlat" y="-80"/>
+      <use href="#coinFlat" y="-96"/><use href="#coinFlat" y="-112"/>
+    </g>
+    <!-- plant out of stack 2 -->
+    <g transform="translate(70 -112)">
+      <path d="M0 0 C -4 -40, 8 -80, 0 -130" stroke="#119C6B" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M2 -40 C 30 -50, 55 -40, 70 -70 C 40 -78, 15 -68, 2 -40 Z" fill="url(#leaf)"/>
+      <path d="M-1 -75 C -30 -82, -58 -72, -72 -104 C -40 -112, -14 -100, -1 -75 Z" fill="url(#leaf)"/>
+      <path d="M3 -110 C 20 -125, 45 -125, 55 -150 C 28 -155, 8 -140, 3 -110 Z" fill="url(#leaf)"/>
+      <path d="M0 -130 C -10 -150, -5 -170, 8 -185 C 18 -165, 12 -145, 0 -130 Z" fill="url(#leaf)"/>
+      <path d="M2 -40 C 25 -48, 45 -48, 62 -64" stroke="#0D7F57" stroke-width="1.5" fill="none" opacity="0.5"/>
+      <path d="M-1 -75 C -25 -82, -45 -84, -64 -100" stroke="#0D7F57" stroke-width="1.5" fill="none" opacity="0.5"/>
+    </g>
+    <!-- stack 3 small -->
+    <g transform="translate(-120 14)">
+      <use href="#coinFlat" y="0"/><use href="#coinFlat" y="-16"/>
+    </g>
+  </g>
+
+  <!-- ===== Savings goal card (left upper) ===== -->
+  <g transform="translate(150 175)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="230" height="120" rx="20" fill="#FFFFFF"/>
+    <circle cx="58" cy="60" r="34" fill="none" stroke="#EEF1F6" stroke-width="10"/>
+    <circle cx="58" cy="60" r="34" fill="none" stroke="#6C5CE7" stroke-width="10" stroke-linecap="round"
+            stroke-dasharray="160 214" transform="rotate(-90 58 60)"/>
+    <text x="58" y="66" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2A44">75%</text>
+    <text x="108" y="45" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#7A8499">Vacation fund</text>
+    <text x="108" y="72" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1F2A44">$3,750</text>
+    <text x="108" y="92" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#16B88A">of $5,000 goal</text>
+  </g>
+
+  <!-- ===== Phone (center) ===== -->
+  <g transform="translate(490 70)" filter="url(#shadow)">
+    <rect x="0" y="0" width="250" height="510" rx="40" fill="url(#phone)"/>
+    <rect x="12" y="12" width="226" height="486" rx="30" fill="#F7F9FC"/>
+    <!-- header -->
+    <path d="M12 42 A30 30 0 0 1 42 12 L208 12 A30 30 0 0 1 238 42 L238 190 L12 190 Z" fill="url(#screenHead)"/>
+    <rect x="95" y="22" width="60" height="14" rx="7" fill="#121A2E"/>
+    <circle cx="44" cy="66" r="14" fill="#FFFFFF" opacity="0.25"/>
+    <circle cx="44" cy="62" r="5" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M35 75 C 37 68, 51 68, 53 75" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="208" cy="66" r="4" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="208" cy="66" r="10" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="2"/>
+    <text x="34" y="112" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#DFF7EE">Total balance</text>
+    <text x="34" y="146" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">$24,580</text>
+    <rect x="34" y="158" width="72" height="20" rx="10" fill="#FFFFFF" opacity="0.22"/>
+    <text x="70" y="172" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">▲ 12.4%</text>
+
+    <!-- chart card -->
+    <rect x="26" y="206" width="198" height="120" rx="16" fill="#FFFFFF"/>
+    <text x="40" y="228" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1F2A44">Net worth</text>
+    <text x="210" y="228" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#7A8499">6M</text>
+    <path d="M40 300 L68 290 L94 296 L120 272 L146 278 L172 252 L210 240 L210 314 L40 314 Z" fill="url(#area)"/>
+    <path d="M40 300 L68 290 L94 296 L120 272 L146 278 L172 252 L210 240" fill="none" stroke="#16B88A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="210" cy="240" r="5" fill="#FFFFFF" stroke="#16B88A" stroke-width="3"/>
+
+    <!-- transactions -->
+    <text x="30" y="352" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1F2A44">Recent</text>
+    <g font-family="Helvetica, Arial, sans-serif">
+      <rect x="26" y="364" width="198" height="40" rx="12" fill="#FFFFFF"/>
+      <circle cx="48" cy="384" r="12" fill="#FFE7C2"/>
+      <path d="M42 380 h12 l-2 8 h-8 Z" fill="#F5A623"/>
+      <text x="68" y="381" font-size="11" font-weight="700" fill="#1F2A44">Groceries</text>
+      <text x="68" y="395" font-size="9" fill="#7A8499">Today</text>
+      <text x="212" y="388" text-anchor="end" font-size="11" font-weight="700" fill="#E5566B">-$64.20</text>
+
+      <rect x="26" y="412" width="198" height="40" rx="12" fill="#FFFFFF"/>
+      <circle cx="48" cy="432" r="12" fill="#D9F5EA"/>
+      <path d="M48 425 v14 M43 430 l5 -5 l5 5" stroke="#16B88A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="68" y="429" font-size="11" font-weight="700" fill="#1F2A44">Salary</text>
+      <text x="68" y="443" font-size="9" fill="#7A8499">Yesterday</text>
+      <text x="212" y="436" text-anchor="end" font-size="11" font-weight="700" fill="#16B88A">+$3,200</text>
+    </g>
+    <!-- nav bar -->
+    <rect x="26" y="462" width="198" height="26" rx="13" fill="#EEF1F6"/>
+    <circle cx="66" cy="475" r="5" fill="#16B88A"/>
+    <circle cx="106" cy="475" r="5" fill="#C3CAD8"/>
+    <circle cx="146" cy="475" r="5" fill="#C3CAD8"/>
+    <circle cx="186" cy="475" r="5" fill="#C3CAD8"/>
+  </g>
+
+  <!-- ===== Credit card (right, tilted) ===== -->
+  <g transform="translate(790 150) rotate(-10)" filter="url(#shadow)">
+    <rect x="0" y="0" width="260" height="160" rx="18" fill="url(#card)"/>
+    <circle cx="230" cy="20" r="90" fill="#FFFFFF" opacity="0.08"/>
+    <circle cx="250" cy="150" r="60" fill="#FFFFFF" opacity="0.06"/>
+    <rect x="24" y="48" width="40" height="30" rx="6" fill="#FFD66B"/>
+    <path d="M24 63 h40 M44 48 v30 M34 48 v30 M54 48 v30" stroke="#E0A421" stroke-width="1.2"/>
+    <path d="M80 54 q8 9 0 18 M88 50 q12 13 0 26" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <text x="24" y="112" font-family="Courier New, monospace" font-size="17" font-weight="700" fill="#FFFFFF" letter-spacing="2">•••• •••• •••• 4821</text>
+    <text x="24" y="140" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#D9D4FF">VALID 09/29</text>
+    <circle cx="206" cy="134" r="14" fill="#FF6B81" opacity="0.95"/>
+    <circle cx="226" cy="134" r="14" fill="#FFD66B" opacity="0.9"/>
+  </g>
+
+  <!-- ===== Spending breakdown card (right lower) ===== -->
+  <g transform="translate(800 340)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="250" height="150" rx="20" fill="#FFFFFF"/>
+    <text x="22" y="34" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2A44">Monthly budget</text>
+    <!-- donut -->
+    <g transform="translate(70 92)">
+      <circle r="36" fill="none" stroke="#16B88A" stroke-width="14" stroke-dasharray="90 136.2" transform="rotate(-90)"/>
+      <circle r="36" fill="none" stroke="#6C5CE7" stroke-width="14" stroke-dasharray="60 166.2" stroke-dashoffset="-90" transform="rotate(-90)"/>
+      <circle r="36" fill="none" stroke="#F5A623" stroke-width="14" stroke-dasharray="45 181.2" stroke-dashoffset="-150" transform="rotate(-90)"/>
+      <circle r="36" fill="none" stroke="#FF6B81" stroke-width="14" stroke-dasharray="31.2 195" stroke-dashoffset="-195" transform="rotate(-90)"/>
+    </g>
+    <g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#4A5468">
+      <circle cx="134" cy="66" r="5" fill="#16B88A"/><text x="146" y="70">Housing</text>
+      <circle cx="134" cy="88" r="5" fill="#6C5CE7"/><text x="146" y="92">Savings</text>
+      <circle cx="134" cy="110" r="5" fill="#F5A623"/><text x="146" y="114">Food</text>
+      <circle cx="134" cy="132" r="5" fill="#FF6B81"/><text x="146" y="136">Fun</text>
+    </g>
+  </g>
+
+  <!-- ===== Floating coins ===== -->
+  <g transform="translate(440 130) rotate(-15)">
+    <circle r="24" fill="url(#coinSide)"/>
+    <circle r="20" fill="url(#coin)"/>
+    <text y="7" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#C77C05">$</text>
+  </g>
+  <g transform="translate(790 560) rotate(12)">
+    <circle r="30" fill="url(#coinSide)"/>
+    <circle r="25" fill="url(#coin)"/>
+    <text y="9" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#C77C05">$</text>
+  </g>
+  <g transform="translate(1100 300) rotate(20)">
+    <circle r="18" fill="url(#coinSide)"/>
+    <circle r="15" fill="url(#coin)"/>
+    <text y="5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#C77C05">$</text>
+  </g>
+
+  <!-- Upward arrow accent -->
+  <g transform="translate(430 470)">
+    <path d="M0 40 L30 10 L50 28 L84 -8" fill="none" stroke="#16B88A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M66 -10 L86 -10 L86 10" fill="none" stroke="#16B88A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#F5A623">
+    <path d="M760 70 l4 12 l12 4 l-12 4 l-4 12 l-4 -12 l-12 -4 l12 -4 Z"/>
+    <path d="M220 430 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 Z"/>
+  </g>
+  <g fill="#6C5CE7">
+    <path d="M1080 410 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 Z"/>
+    <path d="M420 300 l2.5 7 l7 2.5 l-7 2.5 l-2.5 7 l-2.5 -7 l-7 -2.5 l7 -2.5 Z"/>
+  </g>
+  <g fill="#16B88A">
+    <circle cx="700" cy="620" r="5"/>
+    <circle cx="1120" cy="200" r="4"/>
+    <circle cx="80" cy="460" r="5"/>
+  </g>
+</svg>

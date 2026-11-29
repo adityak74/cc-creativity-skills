@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="t d">
+  <title id="t">Saving, ring by ring</title>
+  <desc id="d">A dawn landscape where layered hills rise like a stacked area chart. A small figure climbs a path of coin stepping stones toward a young tree whose cut-away trunk shows growth rings, under a sun drawn like a coin.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF3E6"/>
+      <stop offset="0.6" stop-color="#F8DCC2"/>
+      <stop offset="1" stop-color="#F2C4A4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE3A3" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B79A"/><stop offset="1" stop-color="#DDA287"/>
+    </linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9DB8A6"/><stop offset="1" stop-color="#86A592"/>
+    </linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4F8A78"/><stop offset="1" stop-color="#3F7766"/>
+    </linearGradient>
+    <linearGradient id="h4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F5A50"/><stop offset="1" stop-color="#164840"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6CF6E"/><stop offset="1" stop-color="#D9A53E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1200" height="700" fill="url(#sky)"/>
+
+  <!-- sun as a coin -->
+  <circle cx="930" cy="190" r="190" fill="url(#glow)"/>
+  <circle cx="930" cy="190" r="74" fill="#F7D27A"/>
+  <circle cx="930" cy="190" r="60" fill="none" stroke="#EDB956" stroke-width="3"/>
+  <g stroke="#EDB956" stroke-width="2" opacity="0.8">
+    <line x1="930" y1="124" x2="930" y2="132"/><line x1="930" y1="248" x2="930" y2="256"/>
+    <line x1="864" y1="190" x2="872" y2="190"/><line x1="988" y1="190" x2="996" y2="190"/>
+  </g>
+
+  <!-- faint grid lines in the sky, like a chart -->
+  <g stroke="#E3B999" stroke-width="1" stroke-dasharray="2 8" opacity="0.55">
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="380" x2="1200" y2="380"/>
+    <line x1="0" y1="460" x2="1200" y2="460"/>
+  </g>
+
+  <!-- birds -->
+  <g fill="none" stroke="#7E5F55" stroke-width="2" stroke-linecap="round">
+    <path d="M700 120 q8 -8 16 0 q8 -8 16 0"/>
+    <path d="M748 92 q6 -6 12 0 q6 -6 12 0"/>
+  </g>
+
+  <!-- stacked hills (area-chart bands, rising left to right) -->
+  <path d="M0 520 C200 510 360 470 520 440 S820 360 1000 330 S1150 300 1200 296 L1200 700 L0 700 Z" fill="url(#h1)"/>
+  <path d="M0 560 C220 552 380 520 540 492 S840 420 1020 392 S1160 372 1200 368 L1200 700 L0 700 Z" fill="url(#h2)"/>
+  <path d="M0 600 C240 594 400 568 560 545 S860 488 1040 462 S1170 446 1200 444 L1200 700 L0 700 Z" fill="url(#h3)"/>
+  <path d="M0 640 C260 636 430 618 600 600 S880 556 1060 534 S1170 522 1200 520 L1200 700 L0 700 Z" fill="url(#h4)"/>
+
+  <!-- coin stepping stones climbing the front hill -->
+  <g>
+    <g transform="translate(470 626)"><ellipse rx="22" ry="7" fill="#B9822E"/><ellipse cy="-4" rx="22" ry="7" fill="url(#coin)"/></g>
+    <g transform="translate(560 610)"><ellipse rx="23" ry="7" fill="#B9822E"/><ellipse cy="-4" rx="23" ry="7" fill="url(#coin)"/></g>
+    <g transform="translate(650 594)"><ellipse rx="24" ry="7.5" fill="#B9822E"/><ellipse cy="-5" rx="24" ry="7.5" fill="url(#coin)"/></g>
+    <g transform="translate(740 576)"><ellipse rx="25" ry="8" fill="#B9822E"/><ellipse cy="-5" rx="25" ry="8" fill="url(#coin)"/></g>
+    <g transform="translate(832 558)"><ellipse rx="26" ry="8" fill="#B9822E"/><ellipse cy="-6" rx="26" ry="8" fill="url(#coin)"/></g>
+    <g transform="translate(924 542)"><ellipse rx="27" ry="8.5" fill="#B9822E"/><ellipse cy="-6" rx="27" ry="8.5" fill="url(#coin)"/></g>
+  </g>
+
+  <!-- walker on the fourth stone -->
+  <g transform="translate(740 566)" stroke-linecap="round">
+    <line x1="0" y1="-26" x2="-7" y2="-2" stroke="#2B2B33" stroke-width="5"/>
+    <line x1="0" y1="-26" x2="8" y2="-4" stroke="#2B2B33" stroke-width="5"/>
+    <path d="M-8 -58 L8 -58 L6 -24 L-6 -24 Z" fill="#E9785A"/>
+    <line x1="-6" y1="-52" x2="-14" y2="-34" stroke="#E9785A" stroke-width="5"/>
+    <line x1="7" y1="-52" x2="16" y2="-40" stroke="#E9785A" stroke-width="5"/>
+    <circle cx="1" cy="-68" r="9" fill="#8A5A44"/>
+    <path d="M-8 -71 q9 -10 18 0" fill="#2B2B33"/>
+  </g>
+
+  <!-- young tree at the crest, trunk cut away to show growth rings -->
+  <g transform="translate(1040 528)">
+    <ellipse cx="0" cy="4" rx="46" ry="8" fill="#0F3A33" opacity="0.6"/>
+    <rect x="-12" y="-90" width="24" height="92" rx="6" fill="#7A5038"/>
+    <!-- cut-away window -->
+    <g transform="translate(0 -40)">
+      <circle r="20" fill="#E8C48F" stroke="#7A5038" stroke-width="3"/>
+      <circle r="15" fill="none" stroke="#C4945C" stroke-width="2"/>
+      <circle r="10.5" fill="none" stroke="#C4945C" stroke-width="1.6"/>
+      <circle r="6.5" fill="none" stroke="#C4945C" stroke-width="1.3"/>
+      <circle r="3" fill="#C4945C"/>
+    </g>
+    <path d="M0 -84 C-10 -100 -26 -104 -36 -110" stroke="#7A5038" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M0 -88 C10 -104 26 -110 40 -114" stroke="#7A5038" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="-44" cy="-132" r="38" fill="#2F7A63"/>
+    <circle cx="40" cy="-138" r="42" fill="#2F7A63"/>
+    <circle cx="0" cy="-172" r="50" fill="#3B8C72"/>
+    <circle cx="-20" cy="-188" r="22" fill="#4FA084" opacity="0.8"/>
+    <!-- a few coin-like fruit -->
+    <circle cx="-30" cy="-150" r="7" fill="url(#coin)"/>
+    <circle cx="26" cy="-176" r="7" fill="url(#coin)"/>
+    <circle cx="52" cy="-128" r="7" fill="url(#coin)"/>
+    <circle cx="-4" cy="-130" r="6" fill="url(#coin)"/>
+  </g>
+
+  <!-- foreground grass tufts -->
+  <g stroke="#0F3A33" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M120 660 l-4 -16 M126 660 l2 -20 M132 660 l6 -14"/>
+    <path d="M330 650 l-4 -14 M336 650 l2 -18 M342 650 l6 -12"/>
+    <path d="M1130 600 l-4 -14 M1136 600 l2 -18 M1142 600 l6 -12"/>
+  </g>
+</svg>

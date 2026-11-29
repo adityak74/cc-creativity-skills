@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="0.35" stop-color="#0d1626"/>
+      <stop offset="0.55" stop-color="#2a3a48"/>
+      <stop offset="0.62" stop-color="#4a5a62"/>
+      <stop offset="1" stop-color="#0a0d12"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e8e4d0" stop-opacity="0.55"/>
+      <stop offset="0.4" stop-color="#b8b8a8" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#8a9aa0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd98a" stop-opacity="0.9"/>
+      <stop offset="0.25" stop-color="#f0b850" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#d08a30" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd98a" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff3a2a" stop-opacity="1"/>
+      <stop offset="0.3" stop-color="#d0201a" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#a01010" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9aa8ae" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#9aa8ae" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#9aa8ae" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2328"/>
+      <stop offset="1" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8090a0" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#c8d0d8" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="vignetteTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="vignetteBot" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4dfa2"/>
+      <stop offset="0.5" stop-color="#d2a855"/>
+      <stop offset="1" stop-color="#9c7432"/>
+    </linearGradient>
+    <filter id="blur4"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="blur12"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+      <feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0.08 0"/>
+    </filter>
+    <filter id="fogNoise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.03" numOctaves="3" seed="3"/>
+      <feColorMatrix values="0 0 0 0 0.68  0 0 0 0 0.74  0 0 0 0 0.77  0 0 0 0.9 -0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="800" height="1200" fill="url(#sky)"/>
+
+  <!-- Stars -->
+  <g fill="#cfd8e0">
+    <circle cx="80" cy="340" r="1"/><circle cx="150" cy="420" r="0.8"/><circle cx="690" cy="360" r="1.1"/>
+    <circle cx="610" cy="440" r="0.7"/><circle cx="520" cy="330" r="0.9"/><circle cx="240" cy="370" r="0.7"/>
+    <circle cx="730" cy="470" r="0.8"/><circle cx="60" cy="480" r="0.6"/><circle cx="330" cy="450" r="0.6"/>
+  </g>
+
+  <!-- Moon behind haze -->
+  <circle cx="590" cy="470" r="150" fill="url(#moonGlow)"/>
+  <circle cx="590" cy="470" r="38" fill="#e6e2cc" opacity="0.85"/>
+  <circle cx="602" cy="462" r="36" fill="#3a4855" opacity="0.55"/>
+
+  <!-- Distant tree line / hills -->
+  <path d="M0 610 Q60 590 110 600 T220 595 T320 606 L360 612 L440 612 L480 604 T600 596 T700 602 T800 592 L800 660 L0 660 Z" fill="#1a242c" opacity="0.9"/>
+  <path d="M0 630 L40 600 L55 618 L80 585 L100 620 L130 598 L150 625 L340 630 L460 630 L650 622 L670 596 L690 620 L715 588 L740 618 L770 600 L800 626 L800 660 L0 660 Z" fill="#141c22"/>
+
+  <!-- Ground -->
+  <rect y="640" width="800" height="560" fill="url(#ground)"/>
+
+  <!-- Gravel bed between tracks -->
+  <polygon points="398,640 402,640 640,1200 160,1200" fill="#14191d"/>
+
+  <!-- Sleepers -->
+  <g fill="#2a2a26">
+    <polygon points="391,646 409,646 410,648 390,648"/>
+    <polygon points="388,656 412,656 413,659 387,659"/>
+    <polygon points="384,670 416,670 418,674 382,674"/>
+    <polygon points="377,690 423,690 426,696 374,696"/>
+    <polygon points="367,718 433,718 437,726 363,726"/>
+    <polygon points="352,758 448,758 454,770 346,770"/>
+    <polygon points="330,818 470,818 479,836 321,836"/>
+    <polygon points="296,906 504,906 518,932 282,932"/>
+    <polygon points="244,1040 556,1040 578,1080 222,1080"/>
+    <polygon points="170,1180 630,1180 650,1200 150,1200"/>
+  </g>
+
+  <!-- Rails -->
+  <polygon points="397,640 399,640 262,1200 236,1200" fill="url(#rail)"/>
+  <polygon points="401,640 403,640 564,1200 538,1200" fill="url(#rail)"/>
+
+  <!-- Receding train -->
+  <g>
+    <rect x="384" y="612" width="32" height="30" rx="3" fill="#0c0f12"/>
+    <rect x="388" y="606" width="24" height="8" rx="3" fill="#0c0f12"/>
+    <rect x="390" y="618" width="8" height="6" fill="#2a3036"/>
+    <rect x="402" y="618" width="8" height="6" fill="#2a3036"/>
+    <circle cx="400" cy="636" r="34" fill="url(#redGlow)"/>
+    <circle cx="400" cy="636" r="2.6" fill="#ff6a50"/>
+    <!-- smoke trailing -->
+    <path d="M400 604 C390 580 420 560 405 535 C395 515 430 500 420 470" stroke="#8a969c" stroke-width="10" fill="none" opacity="0.22" filter="url(#blur4)"/>
+  </g>
+
+  <!-- Red reflection on rails -->
+  <polygon points="397,642 399,642 360,800 352,800" fill="#ff3a2a" opacity="0.25" filter="url(#blur4)"/>
+  <polygon points="401,642 403,642 448,800 440,800" fill="#ff3a2a" opacity="0.25" filter="url(#blur4)"/>
+
+  <!-- Platform (left) -->
+  <polygon points="0,700 375,640 380,646 0,760" fill="#3a4148"/>
+  <polygon points="0,760 380,646 382,654 0,800" fill="#1a1e22"/>
+  <polygon points="0,700 375,640 0,640" fill="#262d33"/>
+  <!-- platform edge line -->
+  <polygon points="0,756 378,645 379,647 0,764" fill="#c8b070" opacity="0.5"/>
+
+  <!-- Distant platform lamps -->
+  <g>
+    <rect x="300" y="608" width="2" height="38" fill="#0a0c0e"/>
+    <circle cx="301" cy="608" r="10" fill="url(#lampGlow)"/>
+    <rect x="236" y="590" width="3" height="66" fill="#0a0c0e"/>
+    <circle cx="237" cy="590" r="16" fill="url(#lampGlow)"/>
+  </g>
+
+  <!-- Main lamppost -->
+  <g>
+    <polygon points="126,488 82,770 220,770 156,488" fill="url(#cone)" opacity="0.8"/>
+    <ellipse cx="146" cy="766" rx="90" ry="14" fill="#ffd98a" opacity="0.18" filter="url(#blur4)"/>
+    <rect x="137" y="480" width="6" height="290" fill="#07090b"/>
+    <rect x="131" y="764" width="18" height="10" fill="#07090b"/>
+    <path d="M140 482 Q140 460 160 460 L160 466 Q146 466 146 482 Z" fill="#07090b"/>
+    <path d="M150 466 L170 466 L166 488 L154 488 Z" fill="#07090b"/>
+    <rect x="155" y="474" width="10" height="12" fill="#ffe3a0"/>
+    <circle cx="160" cy="482" r="70" fill="url(#lampGlow)"/>
+  </g>
+
+  <!-- Station sign -->
+  <g>
+    <rect x="232" y="660" width="3" height="40" fill="#07090b"/>
+    <rect x="272" y="652" width="3" height="40" fill="#07090b"/>
+    <rect x="222" y="636" width="64" height="20" fill="#0b0e11" stroke="#6a6248" stroke-width="1"/>
+    <text x="254" y="650" font-family="Georgia, 'Times New Roman', serif" font-size="9" letter-spacing="1.5" fill="#c9b37a" text-anchor="middle">ASHFORD</text>
+  </g>
+
+  <!-- Lone figure in trench coat -->
+  <g fill="#030405">
+    <!-- hat -->
+    <ellipse cx="190" cy="660" rx="17" ry="3.5"/>
+    <path d="M180 660 Q181 646 190 645 Q199 646 200 660 Z"/>
+    <!-- head -->
+    <ellipse cx="190" cy="666" rx="6.5" ry="7"/>
+    <!-- coat -->
+    <path d="M176 676 Q190 670 204 676 L210 712 L214 752 L198 754 L190 740 L182 754 L166 752 L170 712 Z"/>
+    <!-- collar -->
+    <path d="M182 672 L190 684 L198 672 L202 676 L190 690 L178 676 Z"/>
+    <!-- arm holding suitcase -->
+    <path d="M204 680 L212 714 L208 716 L200 686 Z"/>
+    <!-- suitcase -->
+    <rect x="203" y="716" width="22" height="16" rx="2"/>
+    <rect x="210" y="712" width="8" height="4" rx="1" fill="none" stroke="#030405" stroke-width="1.5"/>
+    <!-- legs -->
+    <rect x="178" y="752" width="5" height="14"/>
+    <rect x="197" y="752" width="5" height="14"/>
+  </g>
+  <!-- rim light on figure -->
+  <path d="M177 677 L171 712 L167 750" stroke="#ffd98a" stroke-width="1" fill="none" opacity="0.5"/>
+  <path d="M181 660 Q182 647 190 646" stroke="#ffd98a" stroke-width="0.8" fill="none" opacity="0.5"/>
+  <!-- long shadow -->
+  <polygon points="172,766 206,766 290,800 250,808" fill="#000" opacity="0.5" filter="url(#blur4)"/>
+
+  <!-- Fog -->
+  <rect y="560" width="800" height="200" filter="url(#fogNoise)" opacity="0.55"/>
+  <rect y="580" width="800" height="140" fill="url(#fog)"/>
+  <rect y="760" width="800" height="200" filter="url(#fogNoise)" opacity="0.25"/>
+
+  <!-- Vignettes -->
+  <rect width="800" height="420" fill="url(#vignetteTop)"/>
+  <rect y="860" width="800" height="340" fill="url(#vignetteBot)"/>
+  <rect width="800" height="1200" filter="url(#grain)"/>
+
+  <!-- Clock motif -->
+  <g transform="translate(400 105)" opacity="0.9">
+    <circle r="26" fill="none" stroke="url(#gold)" stroke-width="1.5"/>
+    <circle r="21" fill="none" stroke="#9c7432" stroke-width="0.6"/>
+    <g stroke="#d2a855" stroke-width="1.2">
+      <line x1="0" y1="-21" x2="0" y2="-17"/><line x1="21" y1="0" x2="17" y2="0"/>
+      <line x1="0" y1="21" x2="0" y2="17"/><line x1="-21" y1="0" x2="-17" y2="0"/>
+    </g>
+    <line x1="0" y1="0" x2="0" y2="-15" stroke="#f4dfa2" stroke-width="1.6"/>
+    <line x1="0" y1="0" x2="-9" y2="-5" stroke="#f4dfa2" stroke-width="2"/>
+    <circle r="1.8" fill="#f4dfa2"/>
+    <line x1="-180" y1="0" x2="-40" y2="0" stroke="#9c7432" stroke-width="0.8"/>
+    <line x1="40" y1="0" x2="180" y2="0" stroke="#9c7432" stroke-width="0.8"/>
+  </g>
+
+  <!-- Title -->
+  <g font-family="Georgia, 'Times New Roman', Times, serif" text-anchor="middle">
+    <text x="400" y="185" font-size="30" letter-spacing="14" fill="#c9b37a" font-style="italic">THE</text>
+    <text x="400" y="262" font-size="78" letter-spacing="6" fill="url(#gold)">LAST TRAIN</text>
+    <text x="400" y="306" font-size="26" letter-spacing="12" fill="#c9b37a" font-style="italic">to</text>
+    <text x="400" y="384" font-size="86" letter-spacing="10" fill="url(#gold)">ASHFORD</text>
+  </g>
+
+  <!-- Tagline -->
+  <text x="400" y="1030" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#b9c2c8" text-anchor="middle" letter-spacing="1">One passenger boarded. None arrived.</text>
+
+  <!-- Author -->
+  <line x1="300" y1="1065" x2="500" y2="1065" stroke="#9c7432" stroke-width="0.8"/>
+  <text x="400" y="1120" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="9" fill="url(#gold)" text-anchor="middle">ELEANOR VANCE</text>
+  <text x="400" y="1152" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="5" fill="#8a949a" text-anchor="middle">A MYSTERY</text>
+</svg>
