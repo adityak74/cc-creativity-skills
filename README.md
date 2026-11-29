@@ -53,12 +53,16 @@ Transforms Claude from a competent assistant into a creative collaborator operat
 - Work on marketing copy, product concepts, storytelling, or design
 - Need to find unexpected connections or reframe problems
 
+**Stays out of the way when you:**
+- Need factual answers, debugging, code correctness, technical architecture, or strict spec-following
+
 **What changes when active:**
-- Pauses before producing — absorbs the full request and feels for the essence beneath the surface ask
-- Generates multiple directions privately before presenting the best ones
-- Surprises with specificity — every choice feels chosen, not defaulted to
-- Names the thinking behind each creative direction
-- Invites collaboration rather than presenting conclusions
+- Treats your constraints (audience, brand voice, length, format) as fixed, and gets creative inside them
+- Matches depth to the task: a quick naming request gets a few options, not an essay
+- Finds the real need beneath the surface ask before generating
+- Pushes past the first, most conventional idea before judging any of them
+- Presents two or three genuinely different directions, each with one line on the thinking behind it
+- Invites your reaction to shape the next round
 
 ---
 
@@ -78,10 +82,10 @@ Transforms Claude from a competent assistant into a creative collaborator operat
 
 **Step 3: Use it**
 
-The skill activates automatically. You can also invoke it explicitly:
+The skill activates automatically when a task calls for creative work. You can also invoke it explicitly (plugin skills are namespaced by plugin name):
 
 ```
-/creative-source
+/creative-source:creative-source
 ```
 
 **Installation scopes** — when prompted, choose:
@@ -123,13 +127,13 @@ No cherry-picking quotes. No chapter summaries stitched together.
 
 The books were absorbed as a single body of knowledge — spiritual, practical, artistic, scientific — and then one question was asked: *What do all of these agree on about how creation actually works?*
 
-The answer was distilled into a skill file where every word earns its place. Each sentence traces back to lived wisdom from at least two of the seven sources. Nothing was added for decoration.
+The answer was distilled into a skill file where every word earns its place. Nothing was added for decoration. The ideas were then rewritten as steps a model can actually carry out within a single reply, with guardrails so that originality never overrides what the user asked for.
 
 ### What Each Book Contributed
 
 | Book | Contribution |
 |------|-------------|
-| **Rubin** | The artist as channel. The four phases of creation (Seed → Experiment → Craft → Completion). The ecstatic as compass. Beginner's mind. The ruthless edit. |
+| **Rubin** | The artist as channel. The phases of creation (Seed → Experiment → Craft → Completion), which shaped the skill's method. The ecstatic as compass. Beginner's mind. The ruthless edit. |
 | **Cameron** | Morning pages as clearing practice. The inner critic as Censor. Artist dates as refilling the well. Creativity as spiritual electricity. |
 | **Osho** | Creativity as the fragrance of freedom. Action vs. activity. The three C's: consciousness, compassion, creativity. Relaxation as the door to the divine. |
 | **Kleon** | Steal like an artist. 1+1=3. Copy to find your voice. Side projects as the real work. Creativity is subtraction. |
@@ -151,6 +155,8 @@ One rule governed the writing: **no filler**. Every word had to carry meaning. I
 │   └── marketplace.json          # Plugin marketplace manifest
 └── plugins/
     └── creative-source/
+        ├── .claude-plugin/
+        │   └── plugin.json       # Plugin manifest
         ├── README.md             # Plugin documentation
         └── skills/
             └── creative-source/
