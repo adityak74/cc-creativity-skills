@@ -66,6 +66,84 @@ Transforms Claude from a competent assistant into a creative collaborator operat
 
 ---
 
+## With vs. Without
+
+Same prompt, same model, two fresh Claude Code sessions. One had skills disabled; the other loaded this plugin and invoked the skill. Replies are unedited.
+
+**Prompt:** *Suggest names for a note-taking app built for night-shift nurses.*
+
+| | Without the skill | With the skill |
+|---|---|---|
+| **Shape** | 17 names in 4 groups, then top picks | 6 names in 3 directions, plus one deliberately risky option |
+| **Starts with** | The list | The real need: something a nurse can find at 4am and trust with handoff notes |
+| **Names** | Mostly night or handoff words: *Moonlog, Nocturne, Relay, Bridge, Owl Shift* | Taken from nurses' own world: *Penlight, Call Light, Report, Night Float* |
+| **Ends with** | A tip about trademarks | Two questions that narrow the next round |
+
+<details>
+<summary><b>Without the skill</b>: full reply</summary>
+
+Here are some options, grouped by the feeling each one gives:
+
+**Night and quiet**
+- **Nightjar**: a bird that's active at night. Short and easy to remember, and it hints at jotting things down.
+- **Moonlog**: says plainly what it is, with a soft tone.
+- **Lowlight**: fits the dim screens nurses use on dark wards.
+- **Graveyard Notes**: borrows the "graveyard shift" slang nurses already use. It's a bit cheeky.
+- **Nocturne**: sounds calm and polished.
+
+**Handoff and continuity**
+- **Handover**: what every night shift ends with, so the name explains the app's job.
+- **Relay**: notes passed from one shift to the next.
+- **Bridge**: covers the gap between the evening shift and the morning shift.
+- **Carryover**: the things that have to make it to day shift.
+
+**Clinical with some warmth**
+- **Rounds**: short and familiar, and suggests checking on patients through the night.
+- **Q2 Notes**: a nod to "every 2 hours" checks. Insiders will get it.
+- **Vitals & Ink**
+- **Chartside**: like "bedside," but for notes.
+
+**Playful**
+- **3AM**: memorable, and every night nurse knows what 3 a.m. feels like.
+- **Owl Shift**
+- **Midnight Rounds**
+- **Dimlit**
+
+**My top picks:** **Nightjar** if you want a brand that stands out, **Handover** if you want people to know what it does right away, and **Lowlight** for a name that hints at a dark-mode, gentle-on-tired-eyes design.
+
+Before you choose, check trademarks and app store listings, since names like Relay and Bridge are probably already taken in health tech. Also think about how the name sounds when one nurse recommends it to another out loud. Short names that only spell one way, like Nightjar or Rounds, work best for that.
+
+</details>
+
+<details>
+<summary><b>With the skill</b>: full reply</summary>
+
+The name has to be something a nurse can say or find quickly at 4am. It should feel like it was made for them, and it should be serious enough that they'd trust it with notes for handoff.
+
+**1. Named after the tools they already carry**
+- **Penlight.** Every nurse has one in their pocket. It's a small, focused light you can use without waking anyone, which is also what the app should be.
+- **Call Light.** The thing that pulls them down the hallway all night. Here it's turned into something on their side.
+
+**2. Named after the time of night**
+- **Small Hours.** It sounds warmer and more literary than "Night Notes," and it describes the stretch from 2 to 5am when memory gets unreliable.
+- **Third Watch.** A sailing term for the overnight shift. It treats night shift as a real post that someone has to hold, which is how they see it.
+
+**3. Named after what the notes are for**
+- **Report.** Nurses say "giving report" at shift change, so to them the word means handoff. Outsiders won't hear that, and that's fine. It's hard to trademark, though.
+- **Night Float.** The hospital term for staff who cover overnight. Insiders will recognize it right away.
+
+**The risky one:** **Graveyard.** Nurses joke this way among themselves, so it would make them laugh and feel seen. Hospital administrators, and anyone reading it next to a patient's name, may not like it. It works best if you're selling to nurses directly, not to hospitals.
+
+My pick is **Penlight**. It's concrete, short, clinical without being cold, and it hasn't been used to death.
+
+Which matters more to you: that it sounds medical, or that it sounds human? And will nurses pick this app themselves, or will hospitals buy it for them? The answers would narrow the next round.
+
+</details>
+
+Two more comparisons, a fiction opening and team offsite ideas, are in [`examples/with-vs-without.md`](./examples/with-vs-without.md). The offsite one shows the difference most clearly: a thorough generic list without the skill, and three concepts built around a single idea each with it.
+
+---
+
 ## Installation
 
 **Step 1: Add the marketplace**
@@ -153,6 +231,8 @@ One rule governed the writing: **no filler**. Every word had to carry meaning. I
 .
 ├── .claude-plugin/
 │   └── marketplace.json          # Plugin marketplace manifest
+├── examples/
+│   └── with-vs-without.md        # Side-by-side replies with and without the skill
 └── plugins/
     └── creative-source/
         ├── .claude-plugin/
