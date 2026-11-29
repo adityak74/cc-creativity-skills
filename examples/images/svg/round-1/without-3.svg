@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1430"/>
+      <stop offset="0.45" stop-color="#2b3a66"/>
+      <stop offset="0.8" stop-color="#8a7fa0"/>
+      <stop offset="1" stop-color="#e6b8a2"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5d6a8c"/>
+      <stop offset="1" stop-color="#1c2647"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3f5e"/>
+      <stop offset="1" stop-color="#0f1328"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9d6" stop-opacity="0.75"/>
+      <stop offset="0.35" stop-color="#f3c3a8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#f3c3a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe2cf" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#fbe2cf" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="blur"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <clipPath id="frame"><rect width="800" height="800"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- sky -->
+    <rect width="800" height="440" fill="url(#sky)"/>
+    <circle cx="400" cy="430" r="260" fill="url(#glow)"/>
+    <!-- low sun / moon sinking into horizon -->
+    <circle cx="400" cy="432" r="58" fill="#fbe6d4" opacity="0.92"/>
+
+    <!-- sea -->
+    <rect y="430" width="800" height="120" fill="url(#sea)"/>
+    <!-- reflection streak -->
+    <g fill="url(#streak)" filter="url(#blur)">
+      <rect x="360" y="432" width="80" height="4" rx="2"/>
+      <rect x="350" y="442" width="100" height="3" rx="1.5" opacity="0.8"/>
+      <rect x="372" y="452" width="56" height="3" rx="1.5" opacity="0.7"/>
+      <rect x="340" y="463" width="120" height="2" rx="1" opacity="0.55"/>
+      <rect x="380" y="475" width="40" height="2" rx="1" opacity="0.5"/>
+      <rect x="356" y="488" width="88" height="2" rx="1" opacity="0.4"/>
+      <rect x="384" y="502" width="32" height="2" rx="1" opacity="0.35"/>
+      <rect x="366" y="518" width="68" height="1.5" rx="1" opacity="0.3"/>
+    </g>
+    <!-- gentle swell lines -->
+    <g stroke="#c9b9c9" stroke-opacity="0.18" stroke-width="1" fill="none">
+      <path d="M0 458 Q200 454 400 458 T800 457"/>
+      <path d="M0 480 Q200 475 400 481 T800 479"/>
+      <path d="M0 508 Q200 501 400 509 T800 506"/>
+    </g>
+
+    <!-- receding wet sand -->
+    <path d="M0 540 C150 528 260 552 400 544 C540 536 650 556 800 542 L800 800 L0 800 Z" fill="url(#sand)"/>
+    <!-- thin foam edge -->
+    <path d="M0 540 C150 528 260 552 400 544 C540 536 650 556 800 542" stroke="#efd9cf" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+    <!-- tide marks left behind -->
+    <g fill="none" stroke="#b9a9bf" stroke-linecap="round">
+      <path d="M-10 578 C140 566 270 594 410 584 C560 574 660 596 810 580" stroke-opacity="0.22" stroke-width="1.2"/>
+      <path d="M-10 622 C120 608 290 640 430 628 C570 616 680 642 810 624" stroke-opacity="0.16" stroke-width="1"/>
+      <path d="M-10 676 C160 660 300 698 450 682 C590 668 690 700 810 678" stroke-opacity="0.11" stroke-width="1"/>
+      <path d="M-10 740 C180 722 320 764 470 744 C600 728 700 762 810 740" stroke-opacity="0.07" stroke-width="1"/>
+    </g>
+    <!-- glossy reflection on wet sand -->
+    <ellipse cx="400" cy="600" rx="34" ry="60" fill="#fbe2cf" opacity="0.08" filter="url(#blur)"/>
+    <ellipse cx="400" cy="590" rx="10" ry="40" fill="#fbe2cf" opacity="0.12" filter="url(#blur)"/>
+
+    <!-- grain overlay -->
+    <rect width="800" height="800" fill="#ffffff" filter="url(#grain)"/>
+
+    <!-- typography -->
+    <g font-family="Helvetica, Arial, sans-serif" fill="#f2e2d8" text-anchor="middle">
+      <text x="400" y="110" font-size="44" font-weight="300" letter-spacing="22" opacity="0.92">LOW TIDE</text>
+      <line x1="370" y1="134" x2="430" y2="134" stroke="#f2e2d8" stroke-opacity="0.5" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

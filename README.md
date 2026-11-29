@@ -68,7 +68,41 @@ Transforms Claude from a competent assistant into a creative collaborator operat
 
 ## With vs. Without
 
-Same prompt, same model, two fresh Claude Code sessions. One had skills disabled; the other loaded this plugin and invoked the skill. Replies are unedited.
+Same prompt, same model, two fresh Claude Code sessions. One had skills disabled; the other loaded this plugin and invoked the skill.
+
+### Images
+
+Each session was asked for a self-contained SVG, then shown a render of its own result and asked to fix and improve it. The images below are the unedited second drafts.
+
+**1. Summer night market poster.** A classic dusk scene, versus a view from above of a real parking lot with specific, local copy.
+
+![Summer night market poster: without vs. with creative-source](./examples/images/round-2/compare-1.jpg)
+
+**2. Ember & Oak logo.** Three symbols in a badge, versus one mark: an oak log cut in the shape of a coffee bean, glowing at its core.
+
+![Ember & Oak logo: without vs. with creative-source](./examples/images/round-2/compare-2.jpg)
+
+**3. ‘Low Tide’ album cover.** A sunset over the sea, versus the tide-rippled sand that low tide actually leaves behind.
+
+![‘Low Tide’ album cover: without vs. with creative-source](./examples/images/round-2/compare-3.jpg)
+
+**4. Children's book robot.** A friendly waving robot, versus a robot with a bird nesting in its head: a story in one frame.
+
+![Children's book robot: without vs. with creative-source](./examples/images/round-2/compare-4.jpg)
+
+**5. ‘The Last Train to Ashford’ book cover.** A foggy platform scene, versus a single ticket stamped *No return*. The second dropped the author name, which a real cover needs.
+
+![‘The Last Train to Ashford’ book cover: without vs. with creative-source](./examples/images/round-2/compare-5.jpg)
+
+**6. Finance app hero image.** A phone dashboard with coins and a card, versus a climb on coin stepping stones. The first shows the product more plainly; the second is more distinctive.
+
+![Finance app hero image: without vs. with creative-source](./examples/images/round-2/compare-6.jpg)
+
+First drafts, notes on each pair, and the SVG sources are in [`examples/images.md`](./examples/images.md).
+
+### Text
+
+Replies are unedited.
 
 **Prompt:** *Suggest names for a note-taking app built for night-shift nurses.*
 
@@ -232,7 +266,9 @@ One rule governed the writing: **no filler**. Every word had to carry meaning. I
 ├── .claude-plugin/
 │   └── marketplace.json          # Plugin marketplace manifest
 ├── examples/
-│   └── with-vs-without.md        # Side-by-side replies with and without the skill
+│   ├── with-vs-without.md        # Text replies with and without the skill
+│   ├── images.md                 # Image comparisons, both rounds, with notes
+│   └── images/                   # Rendered comparisons and SVG sources
 └── plugins/
     └── creative-source/
         ├── .claude-plugin/

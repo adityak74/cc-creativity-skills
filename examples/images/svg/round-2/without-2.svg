@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Ember &amp; Oak Coffee Roasters</title>
+  <defs>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#B8381A"/>
+      <stop offset="0.55" stop-color="#E46F25"/>
+      <stop offset="1" stop-color="#F6B847"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#F6B847"/>
+      <stop offset="1" stop-color="#FFE29A"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#3A2418"/>
+      <stop offset="1" stop-color="#1E120C"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E46F25" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#E46F25" stop-opacity="0"/>
+    </radialGradient>
+    <path id="topArc" d="M108,400 A292,292 0 0 1 692,400"/>
+    <path id="botArc" d="M92,400 A308,308 0 0 0 708,400"/>
+    <path id="leaf" d="M0,0 C10,-10 22,-8 30,-14 C34,-26 46,-30 54,-22 C60,-34 76,-38 84,-28 C92,-40 108,-40 114,-28 C124,-34 140,-28 138,-16 C152,-14 162,-6 165,0 C162,6 152,14 138,16 C140,28 124,34 114,28 C108,40 92,40 84,28 C76,38 60,34 54,22 C46,30 34,26 30,14 C22,8 10,10 0,0 Z"/>
+    <g id="oakLeaf">
+      <use href="#leaf" fill="#D9B98A"/>
+      <g stroke="#5A3A22" stroke-width="2.5" stroke-linecap="round" fill="none">
+        <path d="M-10,0 L152,0"/>
+        <path d="M40,0 L52,-16 M40,0 L52,16 M76,0 L86,-20 M76,0 L86,20 M108,0 L116,-18 M108,0 L116,18"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Badge -->
+  <circle cx="400" cy="400" r="380" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="362" fill="none" stroke="#F1E2C8" stroke-width="5"/>
+  <circle cx="400" cy="400" r="350" fill="none" stroke="#F1E2C8" stroke-width="1.5"/>
+  <circle cx="400" cy="400" r="258" fill="none" stroke="#F1E2C8" stroke-width="2.5"/>
+
+  <!-- Ring text -->
+  <g fill="#F1E2C8" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text font-size="50" font-weight="bold" letter-spacing="9">
+      <textPath href="#topArc" startOffset="50%">EMBER &amp; OAK</textPath>
+    </text>
+    <text font-size="30" letter-spacing="8">
+      <textPath href="#botArc" startOffset="50%">COFFEE ROASTERS</textPath>
+    </text>
+  </g>
+
+  <!-- Side ember diamonds -->
+  <g fill="#E46F25">
+    <path d="M86,400 l11,-11 l11,11 l-11,11 Z"/>
+    <path d="M692,400 l11,-11 l11,11 l-11,11 Z"/>
+  </g>
+
+  <!-- Warm glow -->
+  <circle cx="400" cy="400" r="200" fill="url(#glow)"/>
+
+  <!-- Oak leaves, splayed like a laurel beneath the flame -->
+  <g transform="translate(412,532) rotate(-28)"><use href="#oakLeaf"/></g>
+  <g transform="translate(388,532) scale(-1,1) rotate(-28)"><use href="#oakLeaf"/></g>
+
+  <!-- Flame -->
+  <path fill="url(#flame)" d="M400,180 C432,245 505,288 505,392 C505,465 458,522 400,522 C342,522 295,465 295,392 C295,330 335,298 348,248 C368,288 374,308 388,320 C394,278 384,228 400,180 Z"/>
+  <!-- Inner flame core -->
+  <path fill="url(#core)" opacity="0.85" d="M400,292 C422,335 468,365 468,428 C468,474 438,506 400,506 C362,506 332,474 332,428 C332,392 357,368 368,340 C381,366 387,377 394,382 C398,352 391,326 400,292 Z"/>
+
+  <!-- Coffee bean in the heart of the flame -->
+  <g transform="rotate(-18 400 442)">
+    <ellipse cx="400" cy="442" rx="40" ry="56" fill="#2A1810"/>
+    <path d="M400,390 C378,422 422,462 400,494" fill="none" stroke="#F0A040" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Rising sparks -->
+  <g fill="#F6B847">
+    <path d="M458,222 l6,-6 l6,6 l-6,6 Z"/>
+    <path d="M336,214 l4,-4 l4,4 l-4,4 Z"/>
+    <path d="M478,262 l4,-4 l4,4 l-4,4 Z"/>
+  </g>
+
+  <!-- Tagline -->
+  <text x="400" y="610" fill="#F1E2C8" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="7" text-anchor="middle">SMALL BATCH</text>
+  <path d="M252,602 H276 M524,602 H548" stroke="#E46F25" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

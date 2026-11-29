@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Ember &amp; Oak Coffee Roasters</title>
+  <defs>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#B8381A"/>
+      <stop offset="0.55" stop-color="#E46F25"/>
+      <stop offset="1" stop-color="#F6B847"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#3A2418"/>
+      <stop offset="1" stop-color="#1E120C"/>
+    </radialGradient>
+    <path id="topArc" d="M100,400 A300,300 0 0 1 700,400"/>
+    <path id="botArc" d="M80,400 A320,320 0 0 0 720,400"/>
+    <path id="leaf" d="M0,0 C20,-18 35,-10 45,-22 C55,-32 70,-20 80,-30 C92,-40 105,-26 118,-32 C132,-36 145,-20 150,0 C145,20 132,36 118,32 C105,26 92,40 80,30 C70,20 55,32 45,22 C35,10 20,18 0,0 Z"/>
+  </defs>
+
+  <!-- Badge -->
+  <circle cx="400" cy="400" r="380" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="356" fill="none" stroke="#F1E2C8" stroke-width="5"/>
+  <circle cx="400" cy="400" r="344" fill="none" stroke="#F1E2C8" stroke-width="1.5"/>
+  <circle cx="400" cy="400" r="258" fill="none" stroke="#F1E2C8" stroke-width="2.5"/>
+
+  <!-- Ring text -->
+  <g fill="#F1E2C8" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text font-size="56" font-weight="bold" letter-spacing="10">
+      <textPath href="#topArc" startOffset="50%">EMBER &amp; OAK</textPath>
+    </text>
+    <text font-size="34" letter-spacing="9">
+      <textPath href="#botArc" startOffset="50%">COFFEE ROASTERS</textPath>
+    </text>
+  </g>
+
+  <!-- Side ember dots -->
+  <g fill="#E46F25">
+    <path d="M100,400 l10,-10 l10,10 l-10,10 Z"/>
+    <path d="M680,400 l10,-10 l10,10 l-10,10 Z"/>
+  </g>
+
+  <!-- Oak leaves -->
+  <g fill="#D9B98A">
+    <g transform="translate(408,520) rotate(-22)">
+      <use href="#leaf"/>
+      <path d="M4,0 L140,0" stroke="#3A2418" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(392,520) scale(-1,1) rotate(-22)">
+      <use href="#leaf"/>
+      <path d="M4,0 L140,0" stroke="#3A2418" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Flame -->
+  <path fill="url(#flame)" d="M400,180 C432,245 505,288 505,392 C505,465 458,522 400,522 C342,522 295,465 295,392 C295,330 335,298 348,248 C368,288 374,308 388,320 C394,278 384,228 400,180 Z"/>
+
+  <!-- Coffee bean in the heart of the flame -->
+  <g transform="rotate(-18 400 425)">
+    <ellipse cx="400" cy="425" rx="50" ry="70" fill="#2A1810"/>
+    <path d="M400,358 C372,398 428,452 400,492" fill="none" stroke="#F0A040" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tagline -->
+  <text x="400" y="602" fill="#F1E2C8" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="7" text-anchor="middle">SMALL BATCH</text>
+  <path d="M300,595 H320 M480,595 H500" stroke="#E46F25" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

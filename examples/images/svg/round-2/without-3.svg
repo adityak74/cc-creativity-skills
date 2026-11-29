@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1029"/>
+      <stop offset="0.45" stop-color="#27355f"/>
+      <stop offset="0.8" stop-color="#8a7fa0"/>
+      <stop offset="1" stop-color="#eab9a0"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a7395"/>
+      <stop offset="1" stop-color="#2a3354"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2738"/>
+      <stop offset="0.5" stop-color="#17151f"/>
+      <stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7a3a6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#c7a3a6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8b9a2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#6c6a92" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe9d6" stop-opacity="0.7"/>
+      <stop offset="0.35" stop-color="#f3c3a8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f3c3a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe2cf" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fbe2cf" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="column" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe2cf" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fbe2cf" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.07"/></feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.4"/></filter>
+    <filter id="softblur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    <clipPath id="frame"><rect width="800" height="800"/></clipPath>
+    <clipPath id="beach"><path d="M0 540 C150 528 260 552 400 544 C540 536 650 556 800 542 L800 800 L0 800 Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- sky -->
+    <rect width="800" height="440" fill="url(#sky)"/>
+    <circle cx="400" cy="430" r="280" fill="url(#glow)"/>
+    <circle cx="400" cy="431" r="56" fill="#fbe6d4"/>
+
+    <!-- sea -->
+    <rect y="430" width="800" height="120" fill="url(#sea)"/>
+    <line x1="0" y1="430.5" x2="800" y2="430.5" stroke="#f6d3c0" stroke-opacity="0.5"/>
+    <g fill="url(#streak)" filter="url(#blur)">
+      <rect x="352" y="433" width="96" height="4" rx="2"/>
+      <rect x="364" y="443" width="72" height="3" rx="1.5" opacity="0.85"/>
+      <rect x="344" y="453" width="112" height="3" rx="1.5" opacity="0.7"/>
+      <rect x="376" y="464" width="48" height="2.5" rx="1.2" opacity="0.65"/>
+      <rect x="356" y="476" width="88" height="2" rx="1" opacity="0.5"/>
+      <rect x="384" y="489" width="32" height="2" rx="1" opacity="0.45"/>
+      <rect x="362" y="503" width="76" height="2" rx="1" opacity="0.35"/>
+      <rect x="388" y="519" width="24" height="1.5" rx="1" opacity="0.3"/>
+    </g>
+    <g stroke="#d9c6cf" stroke-opacity="0.16" stroke-width="1" fill="none">
+      <path d="M0 462 Q200 458 400 462 T800 461"/>
+      <path d="M0 488 Q200 483 400 489 T800 487"/>
+      <path d="M0 516 Q200 509 400 517 T800 514"/>
+    </g>
+
+    <!-- receding wet sand -->
+    <path d="M0 540 C150 528 260 552 400 544 C540 536 650 556 800 542 L800 800 L0 800 Z" fill="url(#sand)"/>
+    <g clip-path="url(#beach)">
+      <!-- wet sheen mirroring the sky near the waterline -->
+      <rect y="528" width="800" height="90" fill="url(#sheen)"/>
+      <!-- continuous light column across the wet sand -->
+      <path d="M384 540 L416 540 L428 800 L372 800 Z" fill="url(#column)" filter="url(#softblur)"/>
+      <rect x="396" y="540" width="8" height="150" fill="url(#column)" filter="url(#blur)"/>
+      <!-- tide pools holding the sky -->
+      <g>
+        <ellipse cx="170" cy="652" rx="96" ry="8" fill="url(#pool)"/>
+        <path d="M76 650 Q170 641 266 650" stroke="#f3d6c7" stroke-opacity="0.4" fill="none"/>
+        <ellipse cx="628" cy="708" rx="128" ry="10" fill="url(#pool)"/>
+        <path d="M502 706 Q628 694 754 706" stroke="#f3d6c7" stroke-opacity="0.35" fill="none"/>
+        <ellipse cx="300" cy="752" rx="54" ry="5" fill="url(#pool)" opacity="0.7"/>
+      </g>
+    </g>
+    <path d="M0 540 C150 528 260 552 400 544 C540 536 650 556 800 542" stroke="#f3dccf" stroke-opacity="0.65" stroke-width="1.5" fill="none"/>
+    <g fill="none" stroke="#b9a9bf" stroke-linecap="round">
+      <path d="M-10 584 C140 572 270 600 410 590 C560 580 660 602 810 586" stroke-opacity="0.2" stroke-width="1.1"/>
+      <path d="M-10 618 C120 606 290 636 430 624 C570 612 680 638 810 620" stroke-opacity="0.13"/>
+      <path d="M-10 690 C160 676 300 712 450 696 C590 682 690 714 810 692" stroke-opacity="0.08"/>
+    </g>
+
+    <rect width="800" height="800" fill="#ffffff" filter="url(#grain)"/>
+
+    <!-- typography (x offset by half letter-spacing to optically center) -->
+    <g font-family="Helvetica, Arial, sans-serif" fill="#f2e2d8" text-anchor="middle">
+      <text x="410" y="112" font-size="40" font-weight="300" letter-spacing="20">LOW TIDE</text>
+      <line x1="376" y1="138" x2="424" y2="138" stroke="#f2e2d8" stroke-opacity="0.45"/>
+    </g>
+  </g>
+</svg>

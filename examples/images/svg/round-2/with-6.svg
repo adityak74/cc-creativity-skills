@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="t d">
+  <title id="t">Saving, ring by ring</title>
+  <desc id="d">A dawn landscape where layered hills rise like a stacked area chart. A walker climbs coin stacks that grow taller step by step toward a tree whose trunk shows growth rings, under a sun drawn like a coin.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF3E6"/>
+      <stop offset="0.6" stop-color="#F8DCC2"/>
+      <stop offset="1" stop-color="#F2C4A4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE3A3" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFE3A3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9B79A"/><stop offset="1" stop-color="#DDA287"/></linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9DB8A6"/><stop offset="1" stop-color="#86A592"/></linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4F8A78"/><stop offset="1" stop-color="#3F7766"/></linearGradient>
+    <linearGradient id="h4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F5A50"/><stop offset="1" stop-color="#123E37"/></linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9D77F"/><stop offset="1" stop-color="#E2B04A"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A9742A"/><stop offset="0.5" stop-color="#C98F35"/><stop offset="1" stop-color="#9A6824"/></linearGradient>
+    <g id="c">
+      <path d="M-24 0 v6 a24 7.5 0 0 0 48 0 v-6 Z" fill="url(#edge)"/>
+      <ellipse rx="24" ry="7.5" fill="url(#coin)"/>
+      <ellipse rx="16" ry="4.6" fill="none" stroke="#E0A940" stroke-width="1.4"/>
+    </g>
+    <ellipse id="sh" rx="30" ry="6" fill="#0B2F29" opacity="0.45"/>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#sky)"/>
+
+  <!-- soft clouds -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <path d="M90 220 a26 26 0 0 1 48 -12 a34 34 0 0 1 62 8 a22 22 0 0 1 14 34 H96 a20 20 0 0 1 -6 -30 Z"/>
+    <path d="M420 140 a18 18 0 0 1 34 -8 a24 24 0 0 1 44 6 a16 16 0 0 1 8 24 H424 a14 14 0 0 1 -4 -22 Z" opacity="0.8"/>
+  </g>
+
+  <!-- coin sun -->
+  <circle cx="930" cy="190" r="200" fill="url(#glow)"/>
+  <circle cx="930" cy="190" r="74" fill="#F7D27A"/>
+  <circle cx="930" cy="190" r="60" fill="none" stroke="#EDB956" stroke-width="3"/>
+  <circle cx="930" cy="190" r="52" fill="none" stroke="#EDB956" stroke-width="1" stroke-dasharray="2 5"/>
+
+  <!-- birds -->
+  <g fill="none" stroke="#7E5F55" stroke-width="2" stroke-linecap="round">
+    <path d="M700 120 q8 -8 16 0 q8 -8 16 0"/>
+    <path d="M748 92 q6 -6 12 0 q6 -6 12 0"/>
+    <path d="M664 150 q5 -5 10 0 q5 -5 10 0"/>
+  </g>
+
+  <!-- stacked hills -->
+  <path d="M0 520 C200 510 360 470 520 440 S820 360 1000 330 S1150 300 1200 296 L1200 700 L0 700 Z" fill="url(#h1)"/>
+  <path d="M0 560 C220 552 380 520 540 492 S840 420 1020 392 S1160 372 1200 368 L1200 700 L0 700 Z" fill="url(#h2)"/>
+  <path d="M0 600 C240 594 400 568 560 545 S860 488 1040 462 S1170 446 1200 444 L1200 700 L0 700 Z" fill="url(#h3)"/>
+  <path d="M0 640 C260 636 430 618 600 600 S880 556 1060 534 S1170 522 1200 520 L1200 700 L0 700 Z" fill="url(#h4)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2">
+    <path d="M0 560 C220 552 380 520 540 492 S840 420 1020 392 S1160 372 1200 368"/>
+    <path d="M0 640 C260 636 430 618 600 600 S880 556 1060 534 S1170 522 1200 520"/>
+  </g>
+
+  <!-- coin stacks growing up the hill: 1,1,2,2,3,4 -->
+  <g>
+    <use href="#sh" xlink:href="#sh" x="470" y="628"/>
+    <use href="#c" xlink:href="#c" x="470" y="620"/>
+
+    <use href="#sh" xlink:href="#sh" x="560" y="618"/>
+    <use href="#c" xlink:href="#c" x="560" y="610"/>
+
+    <use href="#sh" xlink:href="#sh" x="650" y="607"/>
+    <use href="#c" xlink:href="#c" x="650" y="599"/><use href="#c" xlink:href="#c" x="650" y="591"/>
+
+    <use href="#sh" xlink:href="#sh" x="740" y="591"/>
+    <use href="#c" xlink:href="#c" x="740" y="583"/><use href="#c" xlink:href="#c" x="740" y="575"/>
+
+    <use href="#sh" xlink:href="#sh" x="832" y="575"/>
+    <use href="#c" xlink:href="#c" x="832" y="567"/><use href="#c" xlink:href="#c" x="832" y="559"/><use href="#c" xlink:href="#c" x="832" y="551"/>
+
+    <use href="#sh" xlink:href="#sh" x="924" y="560"/>
+    <use href="#c" xlink:href="#c" x="924" y="552"/><use href="#c" xlink:href="#c" x="924" y="544"/><use href="#c" xlink:href="#c" x="924" y="536"/><use href="#c" xlink:href="#c" x="924" y="528"/>
+  </g>
+
+  <!-- walker mid-stride on the two-coin stack -->
+  <g transform="translate(740 575)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-2 -34 L-10 -16 L-10 0" stroke="#2B2B33" stroke-width="6"/>
+    <path d="M2 -34 L16 -22 L22 -10" stroke="#2B2B33" stroke-width="6"/>
+    <path d="M-4 -62 L-14 -48 L-20 -40" stroke="#C85F44" stroke-width="5"/>
+    <rect x="-18" y="-66" width="9" height="20" rx="3" fill="#2F7A63"/>
+    <path d="M-9 -68 L9 -68 L6 -32 L-6 -32 Z" fill="#E9785A" stroke="#E9785A" stroke-width="2"/>
+    <path d="M6 -62 L14 -48 L24 -46" stroke="#E9785A" stroke-width="5"/>
+    <circle cx="2" cy="-79" r="9" fill="#8A5A44" stroke="none"/>
+    <path d="M-7 -81 q9 -12 19 -1 Z" fill="#2B2B33" stroke="none"/>
+  </g>
+
+  <!-- tree at the crest with ring-cut trunk -->
+  <g transform="translate(1040 528)">
+    <ellipse cx="0" cy="6" rx="54" ry="9" fill="#0B2F29" opacity="0.5"/>
+    <path d="M-20 4 C-16 -10 -16 -40 -15 -92 L15 -92 C16 -40 16 -10 20 4 Z" fill="#7A5038"/>
+    <path d="M-28 6 C-20 0 -18 -6 -16 -14 L-12 4 Z M28 6 C20 0 18 -6 16 -14 L12 4 Z" fill="#6A4430"/>
+    <g transform="translate(0 -42)">
+      <circle r="13" fill="#EACB98"/>
+      <circle r="10" fill="none" stroke="#C4945C" stroke-width="1.6"/>
+      <circle r="7" fill="none" stroke="#C4945C" stroke-width="1.3"/>
+      <circle r="4.2" fill="none" stroke="#C4945C" stroke-width="1.1"/>
+      <circle r="1.6" fill="#C4945C"/>
+      <circle r="13" fill="none" stroke="#5E3B28" stroke-width="2"/>
+    </g>
+    <path d="M-4 -86 C-14 -102 -28 -106 -38 -112" stroke="#7A5038" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M4 -90 C14 -106 28 -112 42 -116" stroke="#7A5038" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="-46" cy="-134" r="40" fill="#2A6F5A"/>
+    <circle cx="44" cy="-140" r="44" fill="#2A6F5A"/>
+    <circle cx="0" cy="-176" r="54" fill="#3B8C72"/>
+    <circle cx="-22" cy="-194" r="24" fill="#58A88B" opacity="0.7"/>
+    <g fill="url(#coin)" stroke="#C98F35" stroke-width="1.2">
+      <circle cx="-34" cy="-150" r="7"/>
+      <circle cx="26" cy="-182" r="7"/>
+      <circle cx="58" cy="-128" r="7"/>
+      <circle cx="-4" cy="-136" r="6"/>
+      <circle cx="-62" cy="-120" r="6"/>
+    </g>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#FFF3C9">
+    <path d="M1120 300 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 Z"/>
+    <path d="M968 308 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 Z"/>
+  </g>
+
+  <!-- grass -->
+  <g stroke="#0B2F29" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M120 662 l-4 -16 M126 662 l2 -20 M132 662 l6 -14"/>
+    <path d="M330 652 l-4 -14 M336 652 l2 -18 M342 652 l6 -12"/>
+    <path d="M1130 604 l-4 -14 M1136 604 l2 -18 M1142 604 l6 -12"/>
+  </g>
+</svg>

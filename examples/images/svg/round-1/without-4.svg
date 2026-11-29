@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe6ff"/>
+      <stop offset="1" stop-color="#fff4d6"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fd3e8"/>
+      <stop offset="1" stop-color="#4a9fc2"/>
+    </linearGradient>
+    <linearGradient id="metal2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb36b"/>
+      <stop offset="1" stop-color="#f07f3c"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="0.4" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#fffbd1"/>
+      <stop offset="1" stop-color="#ffd23f"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="800" height="800" fill="url(#sky)"/>
+  <circle cx="660" cy="130" r="60" fill="#ffe27a"/>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="150" cy="140" rx="70" ry="28"/>
+    <ellipse cx="200" cy="120" rx="50" ry="30"/>
+    <ellipse cx="110" cy="125" rx="40" ry="24"/>
+    <ellipse cx="560" cy="250" rx="55" ry="20"/>
+    <ellipse cx="600" cy="236" rx="38" ry="22"/>
+  </g>
+  <!-- hills -->
+  <path d="M0 640 Q200 560 400 630 T800 610 V800 H0 Z" fill="#9edb8a"/>
+  <path d="M0 690 Q250 640 500 690 T800 680 V800 H0 Z" fill="#7cc66b"/>
+  <!-- flowers -->
+  <g>
+    <line x1="120" y1="720" x2="120" y2="690" stroke="#4e9a3f" stroke-width="4"/>
+    <circle cx="120" cy="684" r="10" fill="#ff7aa8"/><circle cx="120" cy="684" r="4" fill="#ffe066"/>
+    <line x1="680" y1="730" x2="680" y2="700" stroke="#4e9a3f" stroke-width="4"/>
+    <circle cx="680" cy="694" r="10" fill="#b48cff"/><circle cx="680" cy="694" r="4" fill="#ffe066"/>
+    <line x1="720" y1="745" x2="720" y2="722" stroke="#4e9a3f" stroke-width="4"/>
+    <circle cx="720" cy="717" r="8" fill="#ff7aa8"/><circle cx="720" cy="717" r="3" fill="#ffe066"/>
+  </g>
+
+  <!-- shadow -->
+  <ellipse cx="400" cy="705" rx="170" ry="22" fill="#3f7d34" opacity="0.3"/>
+
+  <g stroke="#2b3a55" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs -->
+    <rect x="320" y="580" width="44" height="90" rx="14" fill="#c9d6e3"/>
+    <rect x="436" y="580" width="44" height="90" rx="14" fill="#c9d6e3"/>
+    <path d="M300 700 Q300 662 342 662 Q384 662 384 700 Z" fill="url(#metal2)"/>
+    <path d="M416 700 Q416 662 458 662 Q500 662 500 700 Z" fill="url(#metal2)"/>
+
+    <!-- left arm (waving) -->
+    <path d="M270 440 Q210 400 190 330" fill="none" stroke="#2b3a55" stroke-width="34"/>
+    <path d="M270 440 Q210 400 190 330" fill="none" stroke="#c9d6e3" stroke-width="22"/>
+    <circle cx="186" cy="312" r="28" fill="url(#metal2)"/>
+    <path d="M168 296 L160 276 M186 286 L186 264 M204 296 L212 276" fill="none"/>
+
+    <!-- right arm holding flower -->
+    <path d="M530 440 Q590 480 600 540" fill="none" stroke="#2b3a55" stroke-width="34"/>
+    <path d="M530 440 Q590 480 600 540" fill="none" stroke="#c9d6e3" stroke-width="22"/>
+    <line x1="604" y1="555" x2="630" y2="470" stroke="#4e9a3f" stroke-width="6"/>
+    <circle cx="602" cy="560" r="28" fill="url(#metal2)"/>
+
+    <!-- body -->
+    <rect x="260" y="390" width="280" height="210" rx="40" fill="url(#metal)"/>
+    <!-- chest panel -->
+    <rect x="315" y="430" width="170" height="120" rx="20" fill="#eaf6fb"/>
+    <!-- heart -->
+    <path d="M400 525 C350 490 352 455 378 455 C392 455 400 466 400 474 C400 466 408 455 422 455 C448 455 450 490 400 525 Z" fill="#ff5d7a"/>
+    <circle cx="340" cy="455" r="8" fill="#7be07b" stroke-width="4"/>
+    <circle cx="460" cy="455" r="8" fill="#ffd23f" stroke-width="4"/>
+
+    <!-- neck -->
+    <rect x="370" y="360" width="60" height="36" rx="8" fill="#c9d6e3"/>
+
+    <!-- antenna -->
+    <line x1="400" y1="170" x2="400" y2="120"/>
+
+    <!-- head -->
+    <rect x="270" y="165" width="260" height="200" rx="50" fill="url(#metal)"/>
+    <!-- ears -->
+    <rect x="240" y="225" width="34" height="80" rx="14" fill="url(#metal2)"/>
+    <rect x="526" y="225" width="34" height="80" rx="14" fill="url(#metal2)"/>
+    <!-- face plate -->
+    <rect x="300" y="200" width="200" height="135" rx="36" fill="#eaf6fb"/>
+    <!-- eyes -->
+    <circle cx="355" cy="255" r="30" fill="url(#eye)"/>
+    <circle cx="445" cy="255" r="30" fill="url(#eye)"/>
+  </g>
+
+  <!-- antenna bulb (glowing) -->
+  <circle cx="400" cy="108" r="28" fill="#ff5d7a" opacity="0.25"/>
+  <circle cx="400" cy="108" r="16" fill="#ff5d7a" stroke="#2b3a55" stroke-width="6"/>
+  <circle cx="395" cy="103" r="5" fill="#ffffff"/>
+
+  <!-- pupils & highlights -->
+  <circle cx="360" cy="258" r="13" fill="#2b3a55"/>
+  <circle cx="450" cy="258" r="13" fill="#2b3a55"/>
+  <circle cx="365" cy="252" r="5" fill="#fff"/>
+  <circle cx="455" cy="252" r="5" fill="#fff"/>
+  <!-- cheeks -->
+  <ellipse cx="325" cy="300" rx="14" ry="8" fill="#ff9bb0" opacity="0.8"/>
+  <ellipse cx="475" cy="300" rx="14" ry="8" fill="#ff9bb0" opacity="0.8"/>
+  <!-- smile -->
+  <path d="M370 300 Q400 328 430 300" fill="none" stroke="#2b3a55" stroke-width="6" stroke-linecap="round"/>
+  <!-- head shine -->
+  <path d="M295 200 Q300 180 325 175" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <path d="M280 420 Q282 405 298 400" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- flower held -->
+  <g stroke="#2b3a55" stroke-width="4">
+    <circle cx="630" cy="440" r="14" fill="#ff7aa8"/>
+    <circle cx="652" cy="458" r="14" fill="#ff7aa8"/>
+    <circle cx="608" cy="458" r="14" fill="#ff7aa8"/>
+    <circle cx="618" cy="482" r="14" fill="#ff7aa8"/>
+    <circle cx="642" cy="482" r="14" fill="#ff7aa8"/>
+    <circle cx="630" cy="463" r="12" fill="#ffe066"/>
+  </g>
+  <path d="M612 520 Q590 505 600 495 Q615 500 618 515 Z" fill="#7cc66b" stroke="#2b3a55" stroke-width="3"/>
+
+  <!-- sparkles -->
+  <g fill="#ffffff">
+    <path d="M150 420 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6 z"/>
+    <path d="M650 340 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4 l11 -4 z"/>
+  </g>
+</svg>
